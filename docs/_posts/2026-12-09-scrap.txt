@@ -1,0 +1,40 @@
+git --version
+python3 --version
+java -version
+mvn --version
+docker --version
+docker compose version
+
+Python 3.14.2
+openjdk version "17.0.11" 2024-04-16 LTS
+OpenJDK Runtime Environment Zulu17.50+19-CA (build 17.0.11+9-LTS)
+OpenJDK 64-Bit Server VM Zulu17.50+19-CA (build 17.0.11+9-LTS, mixed mode, sharing)
+zsh: command not found: mvn
+Docker version 20.10.20, build 9fdeb9c
+Docker Compose version v2.12.1
+
+fixed maven with manual download:
+Apache Maven 3.10.2 (61b8bc355f4c4325463c22aa9afe4e7811a290f8)
+Maven home: /Users/kevinmunroe/LIB/apache-maven-3.10.2
+Java version: 17.0.11, vendor: Azul Systems, Inc., runtime: /Library/Java/JavaVirtualMachines/zulu-17.jdk/Contents/Home
+Default locale: en_US, platform encoding: UTF-8, time zone: America/Los_Angeles
+OS name: "mac os x", version: "26.6.2", arch: "x86_64", family: "mac"
+
+System Checks: 
+sysctl -n hw.memsize
+sysctl -n hw.ncpu
+df -h /
+sw_vers
+
+kevinmunroe@Sequoia-2019---Kevins-Macbook-Pro LIB % sysctl -n hw.memsize
+17179869184
+kevinmunroe@Sequoia-2019---Kevins-Macbook-Pro LIB % sysctl -n hw.ncpu
+16
+kevinmunroe@Sequoia-2019---Kevins-Macbook-Pro LIB % df -h /
+Filesystem        Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk1s1s1   932Gi    15Gi   438Gi     4%    459k  4.3G    0%   /
+kevinmunroe@Sequoia-2019---Kevins-Macbook-Pro LIB % sw_vers
+ProductName:		macOS
+ProductVersion:		26.6.2
+BuildVersion:		25G83
+
