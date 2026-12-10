@@ -1,0 +1,14 @@
+title: MarketPulse Engineering Journal
+description: >
+  An eight-week journey building a high-volume,
+  real-time data engineering and AI-ready platform.
+
+author: Kevin Munroe
+theme: minima
+markdown: kramdown
+show_excerpts: true
+
+header_pages:
+  - architecture.md
+  - recipes.md
+  - benchmarks.md

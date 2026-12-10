@@ -1,0 +1,42 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+
+# Java
+target/
+*.class
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# IDE
+.idea/
+.vscode/
+.settings/
+.project
+.classpath
+
+# macOS
+.DS_Store
+
+# Runtime data
+data/
+logs/
+checkpoints/
+savepoints/
+*.parquet
+*.jsonl
+*.log
+
+# Jekyll
+_site/
+.jekyll-cache/
+.jekyll-metadata
