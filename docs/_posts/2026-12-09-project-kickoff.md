@@ -143,9 +143,9 @@ Connected to Coinbase WebSocket
 
 Observe there are type=error messages. Coinbase now requires authentication for the full, level2 and level3 channels. Our original assumption that we could access the full market data stream anonymously was incorrect.
 
-The three errors appear to correspond to our three requested trading pairs. The subscriptions response confirms that only the heartbeat channel was successfully subscribed to.
+Connection health ≠ Subscription health ≠ Data health.
 
-So our WebSocket connection works, but we aren't receiving actual market events yet.
+Eventually, MarketPulse should monitor all three independently. This is exactly the kind of engineering detail that makes the project more than a straightforward Kafka data engineering tutorial.
 
 ## Next Steps
 
