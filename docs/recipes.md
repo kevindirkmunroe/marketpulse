@@ -3,4 +3,13 @@ layout: page
 title: Recipes
 ---
 
-Recipes coming soon.
+
+# Technical Recipes
+
+A collection of reusable technical guides,
+configurations and implementation patterns
+developed during the MarketPulse project.
+
+## Week 1 — Live Data Ingestion
+
+- [Day 01 — Project Setup]({{ '/recipes/day-01-setup/' | relative_url }})

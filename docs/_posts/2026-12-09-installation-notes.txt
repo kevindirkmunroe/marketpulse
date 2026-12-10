@@ -1,3 +1,4 @@
+First check for tool versions:
 git --version
 python3 --version
 java -version
@@ -13,14 +14,18 @@ zsh: command not found: mvn
 Docker version 20.10.20, build 9fdeb9c
 Docker Compose version v2.12.1
 
-fixed maven with manual download:
+Maven not found. Fixed maven with manual download:
 Apache Maven 3.10.2 (61b8bc355f4c4325463c22aa9afe4e7811a290f8)
 Maven home: /Users/kevinmunroe/LIB/apache-maven-3.10.2
 Java version: 17.0.11, vendor: Azul Systems, Inc., runtime: /Library/Java/JavaVirtualMachines/zulu-17.jdk/Contents/Home
 Default locale: en_US, platform encoding: UTF-8, time zone: America/Los_Angeles
 OS name: "mac os x", version: "26.6.2", arch: "x86_64", family: "mac"
 
-System Checks: 
+GIT is broken because of xcode error. Run this command to bypass broken xcode to get git working:
+sudo xcode-select --switch /Library/Developer/CommandLineTools
+
+
+Next do System Checks. We'll need these later for sizing Docker container resources etc: 
 sysctl -n hw.memsize
 sysctl -n hw.ncpu
 df -h /
@@ -38,3 +43,108 @@ ProductName:		macOS
 ProductVersion:		26.6.2
 BuildVersion:		25G83
 
+Test Python connector:
+sh-3.2$ /Users/kevinmunroe/DEV/DATA_ENGINEER/marketpulse/.venv/bin/python /Users/kevinmunroe/DEV/DATA_ENGINEER/marketpulse/ingestion/connectors/coinbase.py
+Traceback (most recent call last):
+  File "/Users/kevinmunroe/DEV/DATA_ENGINEER/marketpulse/ingestion/connectors/coinbase.py", line 33, in <module>
+    asyncio.run(stream())
+    ~~~~~~~~~~~^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/runners.py", line 204, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/runners.py", line 127, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/base_events.py", line 719, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/Users/kevinmunroe/DEV/DATA_ENGINEER/marketpulse/ingestion/connectors/coinbase.py", line 22, in stream
+    async with websockets.connect(WS_URL) as ws:
+               ~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "/Users/kevinmunroe/DEV/DATA_ENGINEER/marketpulse/.venv/lib/python3.14/site-packages/websockets/asyncio/client.py", line 576, in __aenter__
+    self.connection = await self
+                      ^^^^^^^^^^
+  File "/Users/kevinmunroe/DEV/DATA_ENGINEER/marketpulse/.venv/lib/python3.14/site-packages/websockets/asyncio/client.py", line 524, in connect
+    connection = await self.open_tcp_connection()
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kevinmunroe/DEV/DATA_ENGINEER/marketpulse/.venv/lib/python3.14/site-packages/websockets/asyncio/client.py", line 445, in open_tcp_connection
+    _, connection = await loop.create_connection(factory, **kwargs)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/base_events.py", line 1198, in create_connection
+    transport, protocol = await self._create_connection_transport(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        ssl_shutdown_timeout=ssl_shutdown_timeout)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/base_events.py", line 1231, in _create_connection_transport
+    await waiter
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/sslproto.py", line 581, in _on_handshake_complete
+    raise handshake_exc
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/sslproto.py", line 563, in _do_handshake
+    self._sslobj.do_handshake()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/ssl.py", line 951, in do_handshake
+    self._sslobj.do_handshake()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+ssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)
+sh-3.2$ /Users/kevinmunroe/DEV/DATA_ENGINEER/marketpulse/.venv/bin/python /Users/kevinmunroe/DEV/DATA_ENGINEER/marketpulse/ingestion/connectors/coinbase.py
+Traceback (most recent call last):
+  File "/Users/kevinmunroe/DEV/DATA_ENGINEER/marketpulse/ingestion/connectors/coinbase.py", line 33, in <module>
+    asyncio.run(stream())
+    ~~~~~~~~~~~^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/runners.py", line 204, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/runners.py", line 127, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/base_events.py", line 719, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/Users/kevinmunroe/DEV/DATA_ENGINEER/marketpulse/ingestion/connectors/coinbase.py", line 22, in stream
+    async with websockets.connect(WS_URL) as ws:
+               ~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "/Users/kevinmunroe/DEV/DATA_ENGINEER/marketpulse/.venv/lib/python3.14/site-packages/websockets/asyncio/client.py", line 576, in __aenter__
+    self.connection = await self
+                      ^^^^^^^^^^
+  File "/Users/kevinmunroe/DEV/DATA_ENGINEER/marketpulse/.venv/lib/python3.14/site-packages/websockets/asyncio/client.py", line 524, in connect
+    connection = await self.open_tcp_connection()
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kevinmunroe/DEV/DATA_ENGINEER/marketpulse/.venv/lib/python3.14/site-packages/websockets/asyncio/client.py", line 445, in open_tcp_connection
+    _, connection = await loop.create_connection(factory, **kwargs)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/base_events.py", line 1198, in create_connection
+    transport, protocol = await self._create_connection_transport(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        ssl_shutdown_timeout=ssl_shutdown_timeout)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/base_events.py", line 1231, in _create_connection_transport
+    await waiter
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/sslproto.py", line 581, in _on_handshake_complete
+    raise handshake_exc
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/sslproto.py", line 563, in _do_handshake
+    self._sslobj.do_handshake()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/ssl.py", line 951, in do_handshake
+    self._sslobj.do_handshake()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+ssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)
+
+This error occurs when Python cannot find or trust the root SSL certificates needed to verify Coinbase's WebSocket server. The fastest way to fix this is to install or update the certifi package and point your SSL context to it.
+
+pip install --upgrade certifi
+
+update connection code:
+import asyncio
+import ssl
+import certifi
+import websockets
+
+async def connect():
+    ssl_context = ssl.create_default_context(cafile=certifi.where())
+    uri = "wss://https://coinbase.com"
+    async with websockets.connect(uri, ssl=ssl_context) as websocket:
+        print("Connected!")
+
+asyncio.run(connect())
