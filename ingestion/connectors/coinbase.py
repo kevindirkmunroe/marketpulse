@@ -14,7 +14,8 @@ SUBSCRIPTION = {
         "SOL-USD"
     ],
     "channels": [
-        "full",
+        "matches",
+        "ticker",
         "heartbeat"
     ]
 }
