@@ -3,6 +3,7 @@ layout: post
 title: "Day 02 — Live Data Profiling & Capacity Planning"
 categories: [devlog]
 tags: [python, streaming, profiling, data-quality]
+excerpt: "Building the ingestion and profiling pipeline, capturing over 111,000 live market events across three experiments, and discovering structural data skew, bursty workloads, and implications for Kafka partitioning."
 ---
 
 ## Objective

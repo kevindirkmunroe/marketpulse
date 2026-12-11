@@ -3,6 +3,8 @@ layout: post
 title: "Day 01 — Project Kickoff & Environment Setup"
 categories: [devlog]
 tags: [architecture, python, github, streaming]
+excerpt: "Establishing the MarketPulse project architecture, configuring the development environment, launching the public engineering journal, and connecting to Coinbase's live market data stream."
+
 ---
 
 ## Introduction
