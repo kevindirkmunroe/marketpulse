@@ -1,0 +1,29 @@
+{
+    "url": "wss://advanced-trade-ws.coinbase.com",
+    "product_ids": [
+        "BTC-USD",
+        "ETH-USD",
+        "SOL-USD",
+        "XRP-USD",
+        "DOGE-USD",
+        "ADA-USD",
+        "AVAX-USD",
+        "LINK-USD",
+        "LTC-USD",
+        "BCH-USD",
+        "DOT-USD",
+        "UNI-USD",
+        "ATOM-USD",
+        "NEAR-USD",
+        "AAVE-USD",
+        "SHIB-USD",
+        "HBAR-USD",
+        "SUI-USD",
+        "XLM-USD",
+        "FIL-USD"
+    ],
+    "channels": [
+        "level2",
+        "heartbeats"
+    ]
+}
