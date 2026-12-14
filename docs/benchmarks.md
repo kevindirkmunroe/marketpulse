@@ -3,4 +3,4 @@ layout: page
 title: Benchmarks 
 ---
 
-Benchmarks documentation coming soon.
+- [Day 03 — Partition Workload Benchmarks]({{ '/benchmarks/day-03-partitioning/' | relative_url }})

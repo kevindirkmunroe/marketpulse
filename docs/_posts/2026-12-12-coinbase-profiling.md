@@ -22,3 +22,5 @@ We ran three 15-minute capture benchmarks scaling from 3 to 20 trading pairs.
 
 ## Next Investigation
 * Diagnose why Runs A and B froze at ~730s—implement explicit WebSocket read timeouts and auto-reconnect logic before trusting long-running ingestion.
+
+Next: [Day 03 — Kafka Infrastructure & Partition Engineering]({{ '/devlog/2026/12/13/kafka-infrastructure.html' | relative_url }})
