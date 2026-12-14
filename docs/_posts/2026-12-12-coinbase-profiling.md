@@ -1,5 +1,6 @@
-# Day 02 — Profiling Coinbase Firehose & Uncovering the BTC Skew Trap
-**Dec 10, 2026** | **Stack:** WebSockets, JSONL, Kafka (Planned), Flink (Planned)
+## Director's Cut- Notes on Day O2 findings
+After reviewing journal, I wanted to go over the reasons why certain decisions were made, in a 
+more conversational manner.
 
 ## The Core Problem
 Before provisioning Kafka brokers or picking partition keys for a live Coinbase feed, we needed ground-truth telemetry. Guessing throughput leads to over-provisioned clusters or hot-partition meltdowns during market volatility.
