@@ -8,6 +8,9 @@ theme: minima
 markdown: kramdown
 show_excerpts: true
 
+kramdown:
+  input: GFM
+
 header_pages:
   - architecture.md
   - recipes.md
