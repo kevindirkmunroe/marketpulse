@@ -48,6 +48,7 @@ Keyed console producer/consumer tests confirmed per-product partition assignment
 After a controlled `docker restart`, cluster ID `5L6g3nShT-eMCtK--X86sw` remained unchanged, leader epoch advanced from 1 to 2, and metadata high watermark advanced from the earlier baseline 13,158 to 14,207. All seven topic names and six replacement records were recovered. Both groups retained all six committed partition offsets (0, 0, 4, 6, 0, 2) with zero lag. No group replay was required to restore those positions.
 
 ## Engineering Findings
+
 ### Summary of Findings
 
 | ID | Title | Finding |
@@ -60,6 +61,7 @@ After a controlled `docker restart`, cluster ID `5L6g3nShT-eMCtK--X86sw` remaine
 | [MP-FIND-010](#mp-find-010--source-dependent-partition-scaling) | Source-Dependent Partition Scaling | The effectiveness of increasing partition count depends on the workload distribution and semantics of the underlying data source. |
 | [MP-FIND-011](#mp-find-011--retention-and-offset-continuity) | Retention and Offset Continuity | Kafka record retention, partition offset progression and consumer group positions are independent mechanisms. Record expiration does not reset partition offsets. |
 | [MP-FIND-012](#mp-find-012--broker-restart-persistence) | Broker Restart Persistence | A controlled broker restart preserves cluster identity, retained application records and independently committed consumer offsets when persistent storage is correctly configured. |
+
 The following findings emerged from controlled experiments using captured market data, Kafka command-line utilities, partition simulations, and broker restart testing. Each finding is supported by empirical observations and informs subsequent architectural decisions.
 
 ### MP-FIND-005 — Large-Message Transport Integrity
