@@ -1,4 +1,4 @@
-## Director's Commentary- Notes on Day O2 findings
+# Day 02 - Notes on Day O2 findings
 After reviewing journal, I wanted to go over the reasons why certain decisions were made, in a 
 more conversational manner.
 
