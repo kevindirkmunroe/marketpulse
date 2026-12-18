@@ -1,4 +1,3 @@
-# Director's Commentary
 ## Day 04 — The Difference Between Engineering and Experimenting
 
 The mental hurdle today wasn't understanding Kafka. It was deciding when I understood enough about Kafka to move on.
