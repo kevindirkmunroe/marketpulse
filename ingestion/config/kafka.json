@@ -1,0 +1,18 @@
+{
+    "bootstrap.servers": "127.0.0.1:9092",
+    "client.id": "marketpulse-ingestion",
+    "acks": "all",
+    "enable.idempotence": true,
+    "max.in.flight.requests.per.connection": 5,
+    "partitioner": "murmur2_random",
+    "message.max.bytes": 16777216,
+    "compression.type": "lz4",
+    "linger.ms": 5,
+    "batch.size": 131072,
+    "queue.buffering.max.messages": 100000,
+    "queue.buffering.max.kbytes": 131072,
+    "delivery.timeout.ms": 120000,
+    "request.timeout.ms": 30000,
+    "statistics.interval.ms": 10000,
+    "allow.auto.create.topics": false
+}

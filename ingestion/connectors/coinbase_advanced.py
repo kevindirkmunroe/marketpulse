@@ -1,29 +1,41 @@
 import argparse
 import asyncio
 import json
-import time
 import websockets
 import ssl
 import certifi
 
-
+from datetime import datetime, timezone
 from pathlib import Path
-from collections import Counter
+
 from ingestion.producers.file_sink import FileSink
+from ingestion.producers.kafka_sink import KafkaSink
+
+from ingestion.producers.message_router import (
+    MessageRouter,
+    ADVANCED_SOURCE,
+    DLQ_TOPIC
+)
+
 from ingestion.profiling.profiler import StreamProfiler
 
-CONFIG_PATH = (
+
+CONFIG_DIR = (
     Path(__file__).resolve().parent.parent
     / "config"
-    / "coinbase_advanced.json"
 )
+
+CONFIG_PATH = CONFIG_DIR / "coinbase_advanced.json"
+KAFKA_CONFIG_PATH = CONFIG_DIR / "kafka.json"
 
 with CONFIG_PATH.open() as f:
     config = json.load(f)
 
 
 async def subscribe(ws):
+
     for channel in config["channels"]:
+
         subscription = {
             "type": "subscribe",
             "channel": channel
@@ -37,36 +49,121 @@ async def subscribe(ws):
         print(f"Subscription requested: {channel}")
 
 
+async def stream(
+    duration_seconds: int,
+    enable_kafka: bool = False
+):
 
-async def stream(duration_seconds):
-    sink = FileSink("data/raw/coinbase_advanced")
     profiler = StreamProfiler(interval=10)
 
+    kafka_sink = None
+    router = None
+    poll_task = None
+
+    stop_event = asyncio.Event()
+
     seen_event_types = set()
+    initialized_products = set()
+
+    capture_completed = False
+
+    file_sink = FileSink("data/raw/coinbase_advanced")
 
     try:
-        ssl_context = ssl.create_default_context(cafile=certifi.where())
-        async with websockets.connect(
-            config["url"],
-            max_size=16 * 1024 * 1024,
-            ssl=ssl_context
-        ) as ws:
 
-            print("Connected to Coinbase Advanced Trade")
+        if enable_kafka:
 
-            await subscribe(ws)
+            with KAFKA_CONFIG_PATH.open() as f:
+                kafka_config = json.load(f)
 
-            capture_timeout = asyncio.timeout(
-                duration_seconds
+            kafka_sink = KafkaSink(kafka_config)
+
+            router = MessageRouter()
+
+            poll_task = asyncio.create_task(
+                kafka_sink.poll_loop(stop_event)
             )
 
-            try:
-                async with capture_timeout:
+            print("Kafka publishing enabled")
+
+        else:
+
+            print("File-only capture mode")
+
+        ssl_context = ssl.create_default_context(
+            cafile=certifi.where()
+        )
+
+        capture_timeout = asyncio.timeout(
+            duration_seconds
+        )
+
+        try:
+
+            async with capture_timeout:
+
+                async with websockets.connect(
+                    config["url"],
+                    max_size=16 * 1024 * 1024,
+                    ssl=ssl_context
+                ) as ws:
+
+                    print(
+                        "Connected to Coinbase Advanced Trade"
+                    )
+
+                    await subscribe(ws)
+
                     async for message in ws:
+
+                        ingested_at = (
+                            datetime.now(timezone.utc)
+                            .isoformat()
+                        )
+
                         event = json.loads(message)
 
-                        sink.write(event)
+                        file_sink.write(
+                            event,
+                            ingested_at=ingested_at
+                        )
+
                         profiler.record(event, message)
+
+                        if kafka_sink is not None:
+
+                            routed = router.route(
+                                source=ADVANCED_SOURCE,
+                                event=event,
+                                ingested_at=ingested_at
+                            )
+
+                            await kafka_sink.write(
+                                topic=routed.topic,
+                                key=routed.key,
+                                payload=routed.payload
+                            )
+
+                            if routed.topic == DLQ_TOPIC:
+
+                                raise RuntimeError(
+                                    "Message routing failed: "
+                                    f"{routed.payload.get('routing_error')}"
+                                )
+
+                            if kafka_sink.failed > 0:
+
+                                raise RuntimeError(
+                                    "Kafka delivery failure detected"
+                                )
+
+                            if poll_task.done():
+
+                                poll_task.result()
+
+                                raise RuntimeError(
+                                    "Kafka polling task stopped unexpectedly"
+                                )
 
                         if (
                             event.get("type") == "error"
@@ -75,53 +172,149 @@ async def stream(duration_seconds):
                             raise RuntimeError(str(event))
 
                         for item in event.get("events", []):
+
                             event_type = item.get(
                                 "type",
                                 event.get("channel", "unknown")
                             )
 
                             if event_type not in seen_event_types:
+
                                 seen_event_types.add(event_type)
 
-                                print(f"First event: {event_type}")
+                                print(
+                                    f"First event: {event_type}"
+                                )
+
+                            if (
+                                event.get("channel") == "l2_data"
+                                and event_type == "snapshot"
+                            ):
+
+                                product_id = item.get("product_id")
+
+                                if (
+                                    product_id
+                                    and product_id not in initialized_products
+                                ):
+
+                                    initialized_products.add(
+                                        product_id
+                                    )
+
+                                    print(
+                                        f"Initial snapshot received: "
+                                        f"{product_id}"
+                                    )
 
                     raise ConnectionError(
                         "WebSocket closed before capture completed"
                     )
 
-            except TimeoutError:
-                if not capture_timeout.expired():
-                    raise
+        except TimeoutError:
 
-                print(
-                    f"Completed {duration_seconds}-second capture"
+            if not capture_timeout.expired():
+                raise
+
+            if "level2" in config["channels"]:
+
+                missing_products = (
+                    set(config["product_ids"])
+                    - initialized_products
                 )
 
+                if missing_products:
+
+                    raise RuntimeError(
+                        "Missing initial snapshots: "
+                        f"{sorted(missing_products)}"
+                    )
+
+            capture_completed = True
+
+            print(
+                f"\nCompleted {duration_seconds}-second capture"
+            )
+
     finally:
-        sink.close()
 
-        if profiler.interval_events:
-            profiler.report()
+        try:
 
-        summary = profiler.summary()
+            file_sink.close()
 
-        summary["source"] = "coinbase_advanced"
-        summary["product_ids"] = config["product_ids"]
+        finally:
 
-        print("\n--- SESSION SUMMARY ---")
-        print(json.dumps(summary, indent=2))
+            try:
 
-        summary_path = sink.path.with_suffix(".summary.json")
+                if poll_task is not None:
 
-        summary_path.write_text(
-            json.dumps(summary, indent=2),
-            encoding="utf-8"
-        )
+                    stop_event.set()
 
-        print(f"\nCapture saved to: {sink.path}")
+                    await poll_task
+
+            finally:
+
+                try:
+
+                    if kafka_sink is not None:
+
+                        print("\nFlushing Kafka producer...")
+
+                        await asyncio.to_thread(
+                            kafka_sink.close
+                        )
+
+                finally:
+
+                    if profiler.interval_events:
+                        profiler.report()
+
+                    summary = profiler.summary()
+
+                    summary["source"] = ADVANCED_SOURCE
+
+                    summary["product_ids"] = (
+                        config["product_ids"]
+                    )
+
+                    summary["initialized_products"] = sorted(
+                        initialized_products
+                    )
+
+                    summary["kafka_enabled"] = enable_kafka
+
+                    summary["capture_completed"] = (
+                        capture_completed
+                    )
+
+                    if kafka_sink is not None:
+
+                        summary["kafka"] = (
+                            kafka_sink.summary()
+                        )
+
+                    print("\n--- SESSION SUMMARY ---")
+
+                    print(json.dumps(
+                        summary,
+                        indent=2
+                    ))
+
+                    summary_path = file_sink.path.with_suffix(
+                        ".summary.json"
+                    )
+
+                    summary_path.write_text(
+                        json.dumps(summary, indent=2),
+                        encoding="utf-8"
+                    )
+
+                    print(f"\nCapture saved: {file_sink.path}")
+                    print(f"Summary saved: {summary_path}")
 
 
 if __name__ == "__main__":
+
     parser = argparse.ArgumentParser(
         description="Coinbase Advanced Trade Level 2 ingestion"
     )
@@ -132,12 +325,26 @@ if __name__ == "__main__":
         default=900
     )
 
+    parser.add_argument(
+        "--kafka",
+        action="store_true",
+        help="Enable Kafka publishing"
+    )
+
     args = parser.parse_args()
 
     if args.duration_seconds <= 0:
         parser.error("duration_seconds must be positive")
 
     try:
-        asyncio.run(stream(args.duration_seconds))
+
+        asyncio.run(
+            stream(
+                duration_seconds=args.duration_seconds,
+                enable_kafka=args.kafka
+            )
+        )
+
     except KeyboardInterrupt:
+
         print("\nStream stopped manually")

@@ -4,3 +4,4 @@ title: Benchmarks
 ---
 
 - [Day 03 — Partition Workload Benchmarks]({{ '/benchmarks/day-03-partitioning/' | relative_url }})
+- [Day 04 — Engineering Findings and Producer Observability]({{ '/benchmarks/day-04-producer-observability/' | relative_url }})

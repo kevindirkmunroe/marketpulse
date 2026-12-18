@@ -20,11 +20,17 @@ class FileSink:
             encoding="utf-8"
         )
 
-    def write(self, message):
+    def write(
+            self,
+            message: dict,
+            ingested_at: str | None = None
+    ):
         record = {
-            "ingested_at": datetime.now(
-                timezone.utc
-            ).isoformat(),
+            "ingested_at": (
+                ingested_at
+                if ingested_at is not None
+                else datetime.now(timezone.utc).isoformat()
+            ),
             "payload": message
         }
 
