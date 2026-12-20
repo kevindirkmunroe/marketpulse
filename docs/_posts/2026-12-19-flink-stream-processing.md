@@ -2,6 +2,7 @@
 layout: post
 title: "Day 05 — From Data Transportation to Stream Processing"
 date: 2026-12-19
+excerpt: "MarketPulse moves beyond data ingestion into real-time analytics with Apache Flink, establishing a functional stateful processing baseline with windowed aggregation and end-to-end numerical reconciliation."
 ---
 
 ## Objective

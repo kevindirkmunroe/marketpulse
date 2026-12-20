@@ -1,4 +1,4 @@
-# Day 05 — The Difference Between Working Code and a Working System
+## 🎬 Day 05 — The Difference Between Working Code and a Working System
 
 Today was the first day that MarketPulse started producing information rather than simply moving it around.
 
