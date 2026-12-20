@@ -1,0 +1,40 @@
+name: marketpulse-flink
+
+services:
+  jobmanager:
+    image: flink:2.1.0-scala_2.12-java17
+    container_name: marketpulse-flink-jobmanager
+    hostname: flink-jobmanager
+    command: jobmanager
+    ports:
+      - "127.0.0.1:8081:8081"
+    environment:
+      FLINK_PROPERTIES: |
+        jobmanager.rpc.address: flink-jobmanager
+        jobmanager.memory.process.size: 1024m
+        parallelism.default: 1
+    mem_limit: 1280m
+    networks:
+      - marketpulse-network
+
+  taskmanager:
+    image: flink:2.1.0-scala_2.12-java17
+    container_name: marketpulse-flink-taskmanager
+    hostname: flink-taskmanager
+    command: taskmanager
+    depends_on:
+      - jobmanager
+    environment:
+      FLINK_PROPERTIES: |
+        jobmanager.rpc.address: flink-jobmanager
+        taskmanager.memory.process.size: 1536m
+        taskmanager.numberOfTaskSlots: 2
+        parallelism.default: 1
+    mem_limit: 1792m
+    networks:
+      - marketpulse-network
+
+networks:
+  marketpulse-network:
+    external: true
+    name: marketpulse-network

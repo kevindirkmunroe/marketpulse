@@ -40,3 +40,4 @@ savepoints/
 _site/
 .jekyll-cache/
 .jekyll-metadata
+coinbase_api_keys.txt

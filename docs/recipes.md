@@ -16,3 +16,4 @@ developed during the MarketPulse project.
 - [Day 02 — Live Data Profiling]({{ '/recipes/day-02-data-profiling/' | relative_url }})
 - [Day 03 — Kafka Infrastructure]({{ '/recipes/day-03-kafka-infrastructure/' | relative_url }})
 - [Day 04 — Kafka Producer Integration: Step-by-Step Guide]({{ '/recipes/day-04-kafka-producer-integration/' | relative_url }})
+- [Day 05 — Flink Stream Processing: Step-by-Step Guide]({{ '/recipes/day-05-flink-stream-processing/' | relative_url }})
