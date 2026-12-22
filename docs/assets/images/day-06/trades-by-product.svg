@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="950" height="715" viewBox="0 0 950 715" role="img" aria-labelledby="title desc">
+<title id="title">Trades by product</title><desc id="desc">Live validation: BTC 175, SOL 48, ETH 34, LTC 21, XRP 19, ADA 11, BCH and NEAR 5 each, AAVE AVAX DOGE 4 each, LINK 3, HBAR 2, SUI UNI FIL 1 each.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#51647B"/></marker><marker id="bluearrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#176EAA"/></marker></defs>
+<rect x="0" y="0" width="950" height="715" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<text x="32" y="45" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#172B4D" text-anchor="start">Trades by product</text>
+<text x="32" y="75" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B" text-anchor="start">338 trades • 16 products with materialized windows</text>
+<line x1="185.0" y1="104" x2="185.0" y2="645" stroke="#B5C5D2" stroke-width="1"/>
+<text x="185.0" y="672" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B" text-anchor="middle">0</text>
+<line x1="291.5" y1="104" x2="291.5" y2="645" stroke="#B5C5D2" stroke-width="1"/>
+<text x="291.5" y="672" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B" text-anchor="middle">30</text>
+<line x1="398.0" y1="104" x2="398.0" y2="645" stroke="#B5C5D2" stroke-width="1"/>
+<text x="398.0" y="672" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B" text-anchor="middle">60</text>
+<line x1="504.5" y1="104" x2="504.5" y2="645" stroke="#B5C5D2" stroke-width="1"/>
+<text x="504.5" y="672" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B" text-anchor="middle">90</text>
+<line x1="611.0" y1="104" x2="611.0" y2="645" stroke="#B5C5D2" stroke-width="1"/>
+<text x="611.0" y="672" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B" text-anchor="middle">120</text>
+<line x1="717.5" y1="104" x2="717.5" y2="645" stroke="#B5C5D2" stroke-width="1"/>
+<text x="717.5" y="672" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B" text-anchor="middle">150</text>
+<line x1="824.0" y1="104" x2="824.0" y2="645" stroke="#B5C5D2" stroke-width="1"/>
+<text x="824.0" y="672" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B" text-anchor="middle">180</text>
+<text x="166" y="137" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#233850" text-anchor="end">BTC-USD</text>
+<rect x="185" y="118" width="621.25" height="24" rx="3" fill="#087F73" stroke="none" stroke-width="1.5"/>
+<text x="815.25" y="136" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#172B4D" text-anchor="start">175</text>
+<text x="166" y="170" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#233850" text-anchor="end">SOL-USD</text>
+<rect x="185" y="151" width="170.39999999999998" height="24" rx="3" fill="#176EAA" stroke="none" stroke-width="1.5"/>
+<text x="364.4" y="169" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#172B4D" text-anchor="start">48</text>
+<text x="166" y="203" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#233850" text-anchor="end">ETH-USD</text>
+<rect x="185" y="184" width="120.69999999999999" height="24" rx="3" fill="#176EAA" stroke="none" stroke-width="1.5"/>
+<text x="314.7" y="202" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#172B4D" text-anchor="start">34</text>
+<text x="166" y="236" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#233850" text-anchor="end">LTC-USD</text>
+<rect x="185" y="217" width="74.55" height="24" rx="3" fill="#176EAA" stroke="none" stroke-width="1.5"/>
+<text x="268.55" y="235" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#172B4D" text-anchor="start">21</text>
+<text x="166" y="269" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#233850" text-anchor="end">XRP-USD</text>
+<rect x="185" y="250" width="67.45" height="24" rx="3" fill="#176EAA" stroke="none" stroke-width="1.5"/>
+<text x="261.45" y="268" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#172B4D" text-anchor="start">19</text>
+<text x="166" y="302" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#233850" text-anchor="end">ADA-USD</text>
+<rect x="185" y="283" width="39.05" height="24" rx="3" fill="#176EAA" stroke="none" stroke-width="1.5"/>
+<text x="233.05" y="301" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#172B4D" text-anchor="start">11</text>
+<text x="166" y="335" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#233850" text-anchor="end">BCH-USD</text>
+<rect x="185" y="316" width="17.75" height="24" rx="3" fill="#176EAA" stroke="none" stroke-width="1.5"/>
+<text x="211.75" y="334" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#172B4D" text-anchor="start">5</text>
+<text x="166" y="368" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#233850" text-anchor="end">NEAR-USD</text>
+<rect x="185" y="349" width="17.75" height="24" rx="3" fill="#176EAA" stroke="none" stroke-width="1.5"/>
+<text x="211.75" y="367" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#172B4D" text-anchor="start">5</text>
+<text x="166" y="401" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#233850" text-anchor="end">AAVE-USD</text>
+<rect x="185" y="382" width="14.2" height="24" rx="3" fill="#176EAA" stroke="none" stroke-width="1.5"/>
+<text x="208.2" y="400" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#172B4D" text-anchor="start">4</text>
+<text x="166" y="434" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#233850" text-anchor="end">AVAX-USD</text>
+<rect x="185" y="415" width="14.2" height="24" rx="3" fill="#176EAA" stroke="none" stroke-width="1.5"/>
+<text x="208.2" y="433" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#172B4D" text-anchor="start">4</text>
+<text x="166" y="467" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#233850" text-anchor="end">DOGE-USD</text>
+<rect x="185" y="448" width="14.2" height="24" rx="3" fill="#176EAA" stroke="none" stroke-width="1.5"/>
+<text x="208.2" y="466" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#172B4D" text-anchor="start">4</text>
+<text x="166" y="500" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#233850" text-anchor="end">LINK-USD</text>
+<rect x="185" y="481" width="10.649999999999999" height="24" rx="3" fill="#176EAA" stroke="none" stroke-width="1.5"/>
+<text x="204.65" y="499" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#172B4D" text-anchor="start">3</text>
+<text x="166" y="533" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#233850" text-anchor="end">HBAR-USD</text>
+<rect x="185" y="514" width="7.1" height="24" rx="3" fill="#176EAA" stroke="none" stroke-width="1.5"/>
+<text x="201.1" y="532" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#172B4D" text-anchor="start">2</text>
+<text x="166" y="566" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#233850" text-anchor="end">SUI-USD</text>
+<rect x="185" y="547" width="3.55" height="24" rx="3" fill="#176EAA" stroke="none" stroke-width="1.5"/>
+<text x="197.55" y="565" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#172B4D" text-anchor="start">1</text>
+<text x="166" y="599" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#233850" text-anchor="end">UNI-USD</text>
+<rect x="185" y="580" width="3.55" height="24" rx="3" fill="#176EAA" stroke="none" stroke-width="1.5"/>
+<text x="197.55" y="598" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#172B4D" text-anchor="start">1</text>
+<text x="166" y="632" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#233850" text-anchor="end">FIL-USD</text>
+<rect x="185" y="613" width="3.55" height="24" rx="3" fill="#176EAA" stroke="none" stroke-width="1.5"/>
+<text x="197.55" y="631" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#172B4D" text-anchor="start">1</text>
+<text x="500" y="701" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B" text-anchor="middle">Trade count</text>
+</svg>

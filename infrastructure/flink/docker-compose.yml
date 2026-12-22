@@ -30,6 +30,10 @@ services:
         taskmanager.memory.process.size: 1536m
         taskmanager.numberOfTaskSlots: 2
         parallelism.default: 1
+
+      CLICKHOUSE_URL: http://clickhouse:8123/
+      CLICKHOUSE_USER: marketpulse
+      CLICKHOUSE_PASSWORD: ${CLICKHOUSE_PASSWORD:?Set CLICKHOUSE_PASSWORD}
     mem_limit: 1792m
     networks:
       - marketpulse-network

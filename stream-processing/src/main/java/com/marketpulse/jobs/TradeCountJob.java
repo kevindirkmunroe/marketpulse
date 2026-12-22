@@ -17,6 +17,8 @@ import org.apache.flink.connector.kafka.source.enumerator.initializer.OffsetsIni
 import org.apache.flink.streaming.api.datastream.DataStream;
 import org.apache.flink.streaming.api.environment.StreamExecutionEnvironment;
 
+import com.marketpulse.sinks.ClickHouseTradeCountSink;
+
 public class TradeCountJob {
 
         private static final String BOOTSTRAP_SERVERS = "kafka:29092";
@@ -61,6 +63,11 @@ public class TradeCountJob {
                                 .name("10-Second Trade Count");
 
                 tradeCounts.print("COUNT");
+
+                tradeCounts
+                                .sinkTo(new ClickHouseTradeCountSink())
+                                .name("ClickHouse Trade Count Sink");
+
                 env.execute("MarketPulse Trade Count");
         }
 }

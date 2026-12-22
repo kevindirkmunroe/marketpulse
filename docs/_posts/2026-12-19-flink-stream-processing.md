@@ -198,3 +198,5 @@ This implementation will serve as the reference baseline for subsequent correctn
 - [Day 05 Implementation Recipe]({{ '/recipes/day-05-flink-stream-processing/' | relative_url }})
 - [Day 05 Engineering Findings]({{ '/benchmarks/day-05-stream-processing/' | relative_url }})
 - [MP-ADR-005 — Processing-Time Baseline]({{ '/decisions/005-processing-time-baseline/' | relative_url }})
+
+Next: [Day 06 — From Stream Processing to Persistent Intelligence]({{ '/devlog/2026/12/21/analytical-storage.html' | relative_url }})

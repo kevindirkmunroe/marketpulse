@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="405" viewBox="0 0 1120 405" role="img" aria-labelledby="title desc">
+<title id="title">Deployed Flink execution graph</title><desc id="desc">Two parallelism-one operator chains connected by a HASH exchange. The window produces console output and ClickHouse writer output.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#51647B"/></marker><marker id="bluearrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#176EAA"/></marker></defs>
+<rect x="0" y="0" width="1120" height="405" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<text x="32" y="45" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#172B4D" text-anchor="start">Deployed Flink execution graph</text>
+<rect x="32" y="104" width="338" height="242" rx="10" fill="#E8F3FA" stroke="#B5C5D2" stroke-width="1.5"/>
+<text x="52" y="137" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#172B4D" text-anchor="start">Source chain · parallelism 1</text>
+<rect x="56" y="157" width="290" height="75" rx="10" fill="#FFFFFF" stroke="#B5C5D2" stroke-width="1.5"/>
+<text x="201.0" y="186" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D" text-anchor="middle">Coinbase Kafka Source</text>
+<text x="201.0" y="213" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B" text-anchor="middle">market.raw.trades</text>
+<line x1="201" y1="232" x2="201" y2="250" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="56" y="252" width="290" height="74" rx="10" fill="#FFFFFF" stroke="#B5C5D2" stroke-width="1.5"/>
+<text x="201.0" y="281" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D" text-anchor="middle">Parse and Filter Trades</text>
+<text x="201.0" y="308" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B" text-anchor="middle">Emit only match events</text>
+<line x1="370" y1="226" x2="462" y2="226" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="416" y="208" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#51647B" text-anchor="middle">HASH</text>
+<rect x="462" y="104" width="626" height="242" rx="10" fill="#E5F5EF" stroke="#B5C5D2" stroke-width="1.5"/>
+<text x="484" y="137" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#172B4D" text-anchor="start">Window / sink chain · parallelism 1</text>
+<rect x="649" y="155" width="250" height="94" rx="10" fill="#FFFFFF" stroke="#B5C5D2" stroke-width="1.5"/>
+<text x="774.0" y="184" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D" text-anchor="middle">10-second window</text>
+<text x="774.0" y="211" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B" text-anchor="middle">Processing-time trigger</text>
+<text x="774.0" y="233" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B" text-anchor="middle">TradeCountAggregate</text>
+<path d="M774 249 V265 H635 V280" fill="none" stroke="#51647B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M774 265 H956 V280" fill="none" stroke="#51647B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="485" y="280" width="300" height="50" rx="10" fill="#FFFFFF" stroke="#B5C5D2" stroke-width="1.5"/>
+<text x="635.0" y="309" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D" text-anchor="middle">Print to Std. Out</text>
+<rect x="800" y="280" width="264" height="50" rx="10" fill="#FFFFFF" stroke="#B5C5D2" stroke-width="1.5"/>
+<text x="932.0" y="309" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D" text-anchor="middle">ClickHouse Sink: Writer</text>
+<text x="32" y="383" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B" text-anchor="start">Reconstructed from the REST execution plan; keyBy(productId) separates the chains.</text>
+</svg>
