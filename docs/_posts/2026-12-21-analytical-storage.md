@@ -110,7 +110,7 @@ The sink uses one synchronous HTTP INSERT per output row. The baseline does not 
 
 All 24 Java unit tests passed (eight parser, six aggregate, ten writer). The live count reconciliation and database restart complete the intended happy-path validation. Retain these tests and metrics; proceed to the next serving/use-case layer before revisiting performance and resilience.
 
-## Director’s Commentary
+## 🎬 Director’s Commentary
 
 ### The Difference Between Processing Data and Making Data Useful
 
