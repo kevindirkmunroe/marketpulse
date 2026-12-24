@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="407" viewBox="0 0 1180 407" role="img" aria-labelledby="title desc"><title id="title">Observed XRP-USD VWAP positions</title><desc id="desc">Three separate normalized scales corresponding to the three XRP windows.</desc><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#51647B"/></marker></defs>
+<rect x="0" y="0" width="1180" height="407" rx="0" fill="#fff" stroke="none" stroke-width="1.4"/>
+<text x="32" y="44" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#172B4D">Observed XRP-USD VWAP positions</text>
+<text x="32" y="75" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">December 24 UTC · each window has its own low and high</text>
+<text x="32" y="137" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">06:25:50 UTC</text>
+<text x="32" y="163" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">6 trades · $2,014.31</text>
+<line x1="400" y1="142" x2="1090" y2="142" stroke="#B5C5D2" stroke-width="8"/>
+<line x1="400" y1="142" x2="462.307" y2="142" stroke="#087F73" stroke-width="8"/>
+<circle cx="462.307" cy="142" r="10" fill="#087F73"/>
+<text x="462.307" y="122" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#087F73">9.03%</text>
+<text x="400" y="168" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">0% low</text>
+<text x="1090" y="168" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">100% high</text>
+<text x="32" y="219" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">06:26:00 UTC</text>
+<text x="32" y="245" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">7 trades · $561.44</text>
+<line x1="400" y1="224" x2="1090" y2="224" stroke="#B5C5D2" stroke-width="8"/>
+<line x1="400" y1="224" x2="885.208" y2="224" stroke="#087F73" stroke-width="8"/>
+<circle cx="885.208" cy="224" r="10" fill="#087F73"/>
+<text x="885.208" y="204" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#087F73">70.32%</text>
+<text x="400" y="250" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">0% low</text>
+<text x="1090" y="250" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">100% high</text>
+<text x="32" y="301" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">06:26:10 UTC</text>
+<text x="32" y="327" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">13 trades · $410.98</text>
+<line x1="400" y1="306" x2="1090" y2="306" stroke="#B5C5D2" stroke-width="8"/>
+<line x1="400" y1="306" x2="1022.5179999999999" y2="306" stroke="#087F73" stroke-width="8"/>
+<circle cx="1022.5179999999999" cy="306" r="10" fill="#087F73"/>
+<text x="1022.5179999999999" y="286" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#087F73">90.22%</text>
+<text x="400" y="332" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">0% low</text>
+<text x="1090" y="332" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">100% high</text>
+<text x="32" y="377" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">Positions use different price spans; increasing positions alone do not establish a price trend.</text>
+</svg>

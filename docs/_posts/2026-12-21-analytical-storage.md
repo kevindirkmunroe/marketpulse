@@ -138,3 +138,4 @@ Disk capacity determines how much data I can retain. RAM determines how much wor
 
 **Build one correct, queryable path before optimizing its parts; let a real downstream question tell me which complexity is worth introducing.**
 
+Next: [Day 07 — From Data Processing to Financial Intelligence]({{ '/devlog/2026/12/23/market-activity-analytics.html' | relative_url }})

@@ -18,3 +18,4 @@ developed during the MarketPulse project.
 - [Day 04 — Kafka Producer Integration: Step-by-Step Guide]({{ '/recipes/day-04-kafka-producer-integration/' | relative_url }})
 - [Day 05 — Flink Stream Processing: Step-by-Step Guide]({{ '/recipes/day-05-flink-stream-processing/' | relative_url }})
 - [Day 06 — ClickHouse & Flink Analytical Storage]({{ '/recipes/day-06-analytical-storage/' | relative_url }})
+- [Day 07 — Market Activity Analytics]({{ '/recipes/day-07-market-activity-analytics/' | relative_url }})

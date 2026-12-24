@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="525" viewBox="0 0 1180 525" role="img" aria-labelledby="title desc"><title id="title">Compare prices on a common scale</title><desc id="desc">Bar chart of normalized range in bps, showing ADA and BTC differences.</desc><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#51647B"/></marker></defs>
+<rect x="0" y="0" width="1180" height="525" rx="0" fill="#fff" stroke="none" stroke-width="1.4"/>
+<text x="32" y="44" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#172B4D">Compare prices on a common scale</text>
+<text x="32" y="75" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">Top eight observed session ranges · 10,000 × (high − low) / low</text>
+<line x1="208" y1="103" x2="208" y2="450" stroke="#B5C5D2" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="208" y="474" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">0</text>
+<line x1="308" y1="103" x2="308" y2="450" stroke="#B5C5D2" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="308" y="474" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">1</text>
+<line x1="408" y1="103" x2="408" y2="450" stroke="#B5C5D2" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="408" y="474" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">2</text>
+<line x1="508" y1="103" x2="508" y2="450" stroke="#B5C5D2" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="508" y="474" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">3</text>
+<line x1="608" y1="103" x2="608" y2="450" stroke="#B5C5D2" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="608" y="474" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">4</text>
+<line x1="708" y1="103" x2="708" y2="450" stroke="#B5C5D2" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="708" y="474" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">5</text>
+<line x1="808" y1="103" x2="808" y2="450" stroke="#B5C5D2" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="808" y="474" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">6</text>
+<line x1="908" y1="103" x2="908" y2="450" stroke="#B5C5D2" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="908" y="474" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">7</text>
+<line x1="1008" y1="103" x2="1008" y2="450" stroke="#B5C5D2" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="1008" y="474" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">8</text>
+<text x="32" y="139" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#172B4D">ADA-USD</text>
+<rect x="208" y="119" width="774.89" height="26" rx="3" fill="#087F73" stroke="none" stroke-width="1.4"/>
+<text x="992.89" y="138" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#087F73">7.7489</text>
+<text x="32" y="180" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#172B4D">SUI-USD</text>
+<rect x="208" y="160" width="697.47" height="26" rx="3" fill="#176EAA" stroke="none" stroke-width="1.4"/>
+<text x="915.47" y="179" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#176EAA">6.9747</text>
+<text x="32" y="221" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#172B4D">XRP-USD</text>
+<rect x="208" y="201" width="634.84" height="26" rx="3" fill="#176EAA" stroke="none" stroke-width="1.4"/>
+<text x="852.84" y="220" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#176EAA">6.3484</text>
+<text x="32" y="262" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#172B4D">LTC-USD</text>
+<rect x="208" y="242" width="564.1899999999999" height="26" rx="3" fill="#176EAA" stroke="none" stroke-width="1.4"/>
+<text x="782.1899999999999" y="261" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#176EAA">5.6419</text>
+<text x="32" y="303" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#172B4D">SOL-USD</text>
+<rect x="208" y="283" width="502.93" height="26" rx="3" fill="#176EAA" stroke="none" stroke-width="1.4"/>
+<text x="720.9300000000001" y="302" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#176EAA">5.0293</text>
+<text x="32" y="344" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#172B4D">BTC-USD</text>
+<rect x="208" y="324" width="380.41" height="26" rx="3" fill="#087F73" stroke="none" stroke-width="1.4"/>
+<text x="598.4100000000001" y="343" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#087F73">3.8041</text>
+<text x="32" y="385" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#172B4D">AVAX-USD</text>
+<rect x="208" y="365" width="339.73" height="26" rx="3" fill="#176EAA" stroke="none" stroke-width="1.4"/>
+<text x="557.73" y="384" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#176EAA">3.3973</text>
+<text x="32" y="426" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#172B4D">ETH-USD</text>
+<rect x="208" y="406" width="316.64" height="26" rx="3" fill="#176EAA" stroke="none" stroke-width="1.4"/>
+<text x="534.64" y="425" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#176EAA">3.1664</text>
+<text x="1030" y="474" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">bps</text>
+<text x="32" y="505" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">ADA: $0.00010 absolute range · BTC: $18.20 absolute range. Relative range is not formal volatility.</text>
+</svg>

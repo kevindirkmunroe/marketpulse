@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="590" viewBox="0 0 1180 590" role="img" aria-labelledby="title desc"><title id="title">MarketPulse | Day 07 analytical path</title><desc id="desc">Existing raw branches and market activity computation; live job reads trade topic only.</desc><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#51647B"/></marker></defs>
+<rect x="0" y="0" width="1180" height="590" rx="0" fill="#fff" stroke="none" stroke-width="1.4"/>
+<text x="32" y="44" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#172B4D">MarketPulse | Day 07 analytical path</text>
+<text x="32" y="75" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">A richer analytical output without changing the existing ingestion path</text>
+<rect x="32" y="110" width="193" height="105" rx="10" fill="#E8F3FA" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="128.5" y="138" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Coinbase Exchange</text>
+<text x="128.5" y="164" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">WebSocket</text>
+<text x="128.5" y="187" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">20 products</text>
+<rect x="255" y="110" width="194" height="105" rx="10" fill="#E8F3FA" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="352.0" y="138" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Python connector</text>
+<text x="352.0" y="164" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Versioned envelopes</text>
+<text x="352.0" y="187" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Raw capture + routing</text>
+<rect x="479" y="110" width="211" height="105" rx="10" fill="#E8F3FA" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="584.5" y="138" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Kafka</text>
+<text x="584.5" y="164" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">market.raw.trades</text>
+<text x="584.5" y="187" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Market envelopes</text>
+<rect x="720" y="110" width="208" height="105" rx="10" fill="#E5F5EF" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="824.0" y="138" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Flink</text>
+<text x="824.0" y="164" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Parse match only</text>
+<text x="824.0" y="187" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">10 s keyed windows</text>
+<rect x="958" y="110" width="190" height="105" rx="10" fill="#E5F5EF" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="1053.0" y="138" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">ClickHouse</text>
+<text x="1053.0" y="164" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">market_activity</text>
+<text x="1053.0" y="187" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">MergeTree</text>
+<line x1="225" y1="162" x2="253" y2="162" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="449" y1="162" x2="477" y2="162" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="690" y1="162" x2="718" y2="162" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="928" y1="162" x2="956" y2="162" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="255" y="274" width="194" height="80" rx="10" fill="#F2F5F8" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="352.0" y="302" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Raw JSONL</text>
+<text x="352.0" y="328" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Independent archive</text>
+<line x1="352" y1="215" x2="352" y2="272" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="479" y="274" width="211" height="80" rx="10" fill="#FFF3D9" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="584.5" y="302" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Operational topic</text>
+<text x="584.5" y="328" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">market.operational</text>
+<path d="M449 197 H462 V314 H477" fill="none" stroke="#51647B" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="720" y="274" width="208" height="80" rx="10" fill="#F2F5F8" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="824.0" y="302" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Console output</text>
+<text x="824.0" y="328" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">ACTIVITY&gt; records</text>
+<line x1="824" y1="215" x2="824" y2="272" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="32" y="408" width="193" height="86" rx="10" fill="#F2F5F8" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="128.5" y="436" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Advanced Trade</text>
+<text x="128.5" y="462" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Level 2 WebSocket</text>
+<rect x="255" y="408" width="194" height="86" rx="10" fill="#F2F5F8" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="352.0" y="436" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Python connector</text>
+<text x="352.0" y="462" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Snapshots + updates</text>
+<rect x="479" y="408" width="211" height="86" rx="10" fill="#F2F5F8" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="584.5" y="436" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Order book topic</text>
+<text x="584.5" y="462" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">market.raw.orderbook</text>
+<line x1="225" y1="451" x2="253" y2="451" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="449" y1="451" x2="477" y2="451" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="720" y="450" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#51647B">Retained, not read by this job</text>
+<text x="32" y="553" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#087F73">Deployed trade path: source + parser  →  HASH exchange  →  keyed window + print / ClickHouse writer.</text>
+</svg>

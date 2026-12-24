@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="535" viewBox="0 0 1180 535" role="img" aria-labelledby="title desc"><title id="title">Independent reconciliation | live capture</title><desc id="desc">All 1443 deliveries, 862 market records, 411 matches, 45 rows. Independent raw aggregation confirms grouped metrics.</desc><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#51647B"/></marker></defs>
+<rect x="0" y="0" width="1180" height="535" rx="0" fill="#fff" stroke="none" stroke-width="1.4"/>
+<text x="32" y="44" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#172B4D">Independent reconciliation | live capture</text>
+<text x="32" y="75" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">Observed 30-second run, December 24 UTC</text>
+<rect x="32" y="115" width="220" height="116" rx="10" fill="#E8F3FA" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="142.0" y="143" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Source capture</text>
+<text x="142.0" y="169" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">1,443 envelopes</text>
+<text x="142.0" y="192" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Local JSONL</text>
+<rect x="302" y="115" width="240" height="116" rx="10" fill="#E8F3FA" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="422.0" y="143" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Kafka delivery</text>
+<text x="422.0" y="169" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">1,443 / 1,443</text>
+<text x="422.0" y="192" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">862 market; 581 other</text>
+<rect x="592" y="115" width="240" height="116" rx="10" fill="#E5F5EF" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="712.0" y="143" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Flink</text>
+<text x="712.0" y="169" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">411 live matches</text>
+<text x="712.0" y="192" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">10 s product windows</text>
+<rect x="882" y="115" width="266" height="116" rx="10" fill="#E5F5EF" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="1015.0" y="143" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">ClickHouse</text>
+<text x="1015.0" y="169" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">45 rows · 411 trades</text>
+<text x="1015.0" y="192" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">18 products · 4 windows</text>
+<line x1="252" y1="173" x2="300" y2="173" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="542" y1="173" x2="590" y2="173" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="832" y1="173" x2="880" y2="173" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="32" y="285" width="336" height="112" rx="10" fill="#F2F5F8" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="200.0" y="313" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Independent Python validator</text>
+<text x="200.0" y="339" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Read raw JSONL; match only</text>
+<text x="200.0" y="362" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Count, sum volumes, extrema</text>
+<path d="M142 231 V283" fill="none" stroke="#51647B" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="476" y="285" width="672" height="112" rx="10" fill="#E5F5EF" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="812.0" y="313" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Compare grouped financial results</text>
+<text x="812.0" y="339" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">90 / 90 exact core comparisons · 411 trades</text>
+<text x="812.0" y="362" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">USD notional = 58,381.05002653578689</text>
+<line x1="368" y1="341" x2="474" y2="341" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M1015 231 V283" fill="none" stroke="#51647B" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="32" y="461" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#087F73">Eight validity checks: zero violations. Duplicate keys: zero.</text>
+<text x="32" y="491" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">Session-level reconciliation only; does not establish exact per-window membership or failure recovery.</text>
+</svg>

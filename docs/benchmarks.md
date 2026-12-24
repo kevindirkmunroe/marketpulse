@@ -7,3 +7,4 @@ title: Benchmarks
 - [Day 04 — Engineering Findings and Producer Observability]({{ '/benchmarks/day-04-producer-observability/' | relative_url }})
 - [Day 05 — Stream Processing Engineering Findings]({{ '/benchmarks/day-05-stream-processing/' | relative_url }})
 - [Day 06 — Analytical Storage: Engineering Findings]({{ '/benchmarks/day-06-analytical-storage/' | relative_url }})
+- [Day 07 — Market Activity Analytics: Engineering Findings]({{ '/benchmarks/day-07-market-activity-analytics/' | relative_url }})

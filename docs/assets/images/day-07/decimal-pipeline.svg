@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="410" viewBox="0 0 1180 410" role="img" aria-labelledby="title desc"><title id="title">Financial decimals across the pipeline</title><desc id="desc">Decimal strings to exact BigDecimal products and sums, fixed-scale validation, then ClickHouse decimal.</desc><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#51647B"/></marker></defs>
+<rect x="0" y="0" width="1180" height="410" rx="0" fill="#fff" stroke="none" stroke-width="1.4"/>
+<text x="32" y="44" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#172B4D">Financial decimals across the pipeline</text>
+<text x="32" y="75" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">Illustrative exact multiplication: 0.00001234 × 0.00000001 = 0.0000000000001234</text>
+<rect x="32" y="120" width="240" height="125" rx="10" fill="#E8F3FA" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="152.0" y="148" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Raw envelope</text>
+<text x="152.0" y="174" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Price and size strings</text>
+<text x="152.0" y="197" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">No double conversion</text>
+<rect x="312" y="120" width="242" height="125" rx="10" fill="#E5F5EF" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="433.0" y="148" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Java BigDecimal</text>
+<text x="433.0" y="174" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Exact product and sum</text>
+<text x="433.0" y="197" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Extrema; VWAP HALF_UP</text>
+<rect x="594" y="120" width="258" height="125" rx="10" fill="#FFF3D9" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="723.0" y="148" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Writer boundary</text>
+<text x="723.0" y="174" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Scale 18; precision ≤ 38</text>
+<text x="723.0" y="197" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Reject lossy conversion</text>
+<rect x="892" y="120" width="256" height="125" rx="10" fill="#E5F5EF" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="1020.0" y="148" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">ClickHouse</text>
+<text x="1020.0" y="174" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">toDecimal128(string, 18)</text>
+<text x="1020.0" y="197" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Decimal(38,18)</text>
+<line x1="272" y1="182" x2="310" y2="182" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="554" y1="182" x2="592" y2="182" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="852" y1="182" x2="890" y2="182" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="32" y="286" width="1116" height="80" rx="10" fill="#F2F5F8" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="52" y="316" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#087F73">Only derived VWAP needs rounding before writing.</text>
+<text x="52" y="344" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">The sums are exact at the chosen stored scale for this capture; incompatible future values are rejected.</text>
+</svg>

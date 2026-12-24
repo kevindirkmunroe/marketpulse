@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="380" viewBox="0 0 1180 380" role="img" aria-labelledby="title desc"><title id="title">Session versus window granularity</title><desc id="desc">Bars compare largest ten-second relative range with full session for ADA and XRP.</desc><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#51647B"/></marker></defs>
+<rect x="0" y="0" width="1180" height="380" rx="0" fill="#fff" stroke="none" stroke-width="1.4"/>
+<text x="32" y="44" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#172B4D">Session versus window granularity</text>
+<text x="32" y="75" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">Normalized high–low price range, basis points</text>
+<rect x="220" y="98" width="18" height="12" rx="1" fill="#176EAA" stroke="none" stroke-width="1.4"/>
+<text x="247" y="109" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">Largest individual window</text>
+<rect x="548" y="98" width="18" height="12" rx="1" fill="#087F73" stroke="none" stroke-width="1.4"/>
+<text x="575" y="109" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">Full session</text>
+<line x1="221" y1="126" x2="221" y2="289" stroke="#B5C5D2" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="221" y="314" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">0</text>
+<line x1="324" y1="126" x2="324" y2="289" stroke="#B5C5D2" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="324" y="314" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">1</text>
+<line x1="427" y1="126" x2="427" y2="289" stroke="#B5C5D2" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="427" y="314" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">2</text>
+<line x1="530" y1="126" x2="530" y2="289" stroke="#B5C5D2" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="530" y="314" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">3</text>
+<line x1="633" y1="126" x2="633" y2="289" stroke="#B5C5D2" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="633" y="314" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">4</text>
+<line x1="736" y1="126" x2="736" y2="289" stroke="#B5C5D2" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="736" y="314" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">5</text>
+<line x1="839" y1="126" x2="839" y2="289" stroke="#B5C5D2" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="839" y="314" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">6</text>
+<line x1="942" y1="126" x2="942" y2="289" stroke="#B5C5D2" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="942" y="314" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">7</text>
+<line x1="1045" y1="126" x2="1045" y2="289" stroke="#B5C5D2" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="1045" y="314" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">8</text>
+<text x="32" y="170" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">ADA-USD</text>
+<rect x="221" y="143" width="398.91900000000004" height="23" rx="3" fill="#176EAA" stroke="none" stroke-width="1.4"/>
+<text x="629.9190000000001" y="160" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#176EAA">3.8730</text>
+<rect x="221" y="172" width="798.1367" height="23" rx="3" fill="#087F73" stroke="none" stroke-width="1.4"/>
+<text x="1029.1367" y="189" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#087F73">7.7489</text>
+<text x="32" y="242" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">XRP-USD</text>
+<rect x="221" y="215" width="653.8851999999999" height="23" rx="3" fill="#176EAA" stroke="none" stroke-width="1.4"/>
+<text x="884.8851999999999" y="232" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#176EAA">6.3484</text>
+<rect x="221" y="244" width="653.8851999999999" height="23" rx="3" fill="#087F73" stroke="none" stroke-width="1.4"/>
+<text x="884.8851999999999" y="261" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#087F73">6.3484</text>
+<text x="1064" y="314" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">bps</text>
+<text x="32" y="354" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">ADA’s extremes span windows. XRP’s observed extremes occur together in its 06:25:50 UTC window.</text>
+</svg>

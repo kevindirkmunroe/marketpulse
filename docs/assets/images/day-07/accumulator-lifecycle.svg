@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="510" viewBox="0 0 1180 510" role="img" aria-labelledby="title desc"><title id="title">Incremental state, not a list of trades</title><desc id="desc">Example per product window creates accumulator, updates sums and extrema, emits derived records.</desc><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#51647B"/></marker></defs>
+<rect x="0" y="0" width="1180" height="510" rx="0" fill="#fff" stroke="none" stroke-width="1.4"/>
+<text x="32" y="44" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#172B4D">Incremental state, not a list of trades</text>
+<text x="32" y="75" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">Illustrative product/window: three trades, each updating the same logical accumulator</text>
+<rect x="32" y="115" width="232" height="105" rx="10" fill="#E8F3FA" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="148.0" y="143" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Incoming match events</text>
+<text x="148.0" y="169" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">100 × 2     102 × 1</text>
+<text x="148.0" y="192" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">98 × 3</text>
+<rect x="320" y="105" width="530" height="249" rx="10" fill="#E5F5EF" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="585.0" y="133" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">MarketActivityAccumulator</text>
+<text x="585.0" y="159" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">createAccumulator(): count = 0, sums = 0</text>
+<text x="585.0" y="182" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">add(): update logical key/window state</text>
+<text x="346" y="221" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#51647B">Trade count</text>
+<text x="823" y="221" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">3</text>
+<text x="346" y="258" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#51647B">Base volume</text>
+<text x="823" y="258" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">6</text>
+<text x="346" y="295" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#51647B">Quote volume</text>
+<text x="823" y="295" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">596</text>
+<text x="346" y="332" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#51647B">Min / max</text>
+<text x="823" y="332" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">98 / 102</text>
+<path d="M264 168 H318" fill="none" stroke="#51647B" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="902" y="115" width="246" height="160" rx="10" fill="#FFF3D9" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="1025.0" y="143" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Window fires</text>
+<text x="1025.0" y="169" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">getResult()</text>
+<text x="1025.0" y="192" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Attach product + time</text>
+<text x="1025.0" y="215" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Range = 4</text>
+<text x="1025.0" y="238" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">VWAP = 99.333…</text>
+<line x1="850" y1="195" x2="900" y2="195" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="32" y="392" width="1116" height="84" rx="10" fill="#F2F5F8" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="52" y="423" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#087F73">One logical accumulator per active product/window</text>
+<text x="52" y="453" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Flink manages state; add() updates it. A finished window emits one record; merge() is available for partial aggregates.</text>
+</svg>

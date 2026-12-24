@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="565" viewBox="0 0 1180 565" role="img" aria-labelledby="title desc"><title id="title">Market activity concentration</title><desc id="desc">Grouped horizontal bars show share of trade count versus USD notional for top seven products by notional.</desc><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#51647B"/></marker></defs>
+<rect x="0" y="0" width="1180" height="565" rx="0" fill="#fff" stroke="none" stroke-width="1.4"/>
+<text x="32" y="44" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#172B4D">Market activity concentration</text>
+<text x="32" y="75" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">Seven highest-notional products of 18 observed · share of the whole capture</text>
+<rect x="220" y="95" width="18" height="12" rx="1" fill="#176EAA" stroke="none" stroke-width="1.4"/>
+<text x="247" y="106" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">Trade-count share</text>
+<rect x="442" y="95" width="18" height="12" rx="1" fill="#087F73" stroke="none" stroke-width="1.4"/>
+<text x="469" y="106" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">USD notional share</text>
+<line x1="221.0" y1="131" x2="221.0" y2="490" stroke="#B5C5D2" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="221.0" y="515" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">0%</text>
+<line x1="353.0" y1="131" x2="353.0" y2="490" stroke="#B5C5D2" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="353.0" y="515" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">10%</text>
+<line x1="485.0" y1="131" x2="485.0" y2="490" stroke="#B5C5D2" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="485.0" y="515" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">20%</text>
+<line x1="617.0" y1="131" x2="617.0" y2="490" stroke="#B5C5D2" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="617.0" y="515" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">30%</text>
+<line x1="749.0" y1="131" x2="749.0" y2="490" stroke="#B5C5D2" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="749.0" y="515" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">40%</text>
+<line x1="881.0" y1="131" x2="881.0" y2="490" stroke="#B5C5D2" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="881.0" y="515" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">50%</text>
+<line x1="1013.0" y1="131" x2="1013.0" y2="490" stroke="#B5C5D2" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="1013.0" y="515" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">60%</text>
+<text x="32" y="166" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#172B4D">BTC-USD</text>
+<rect x="221" y="145" width="732.204" height="14" rx="2" fill="#176EAA" stroke="none" stroke-width="1.4"/>
+<text x="961.204" y="157" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#176EAA">55.47%</text>
+<rect x="221" y="164" width="751.872" height="14" rx="2" fill="#087F73" stroke="none" stroke-width="1.4"/>
+<text x="980.872" y="176" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#087F73">56.96%</text>
+<text x="32" y="215" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#172B4D">ETH-USD</text>
+<rect x="221" y="194" width="125.268" height="14" rx="2" fill="#176EAA" stroke="none" stroke-width="1.4"/>
+<text x="354.26800000000003" y="206" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#176EAA">9.49%</text>
+<rect x="221" y="213" width="181.76399999999998" height="14" rx="2" fill="#087F73" stroke="none" stroke-width="1.4"/>
+<text x="410.764" y="225" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#087F73">13.77%</text>
+<text x="32" y="264" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#172B4D">XRP-USD</text>
+<rect x="221" y="243" width="99.52799999999999" height="14" rx="2" fill="#176EAA" stroke="none" stroke-width="1.4"/>
+<text x="328.528" y="255" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#176EAA">7.54%</text>
+<rect x="221" y="262" width="74.448" height="14" rx="2" fill="#087F73" stroke="none" stroke-width="1.4"/>
+<text x="303.448" y="274" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#087F73">5.64%</text>
+<text x="32" y="313" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#172B4D">SOL-USD</text>
+<rect x="221" y="292" width="86.724" height="14" rx="2" fill="#176EAA" stroke="none" stroke-width="1.4"/>
+<text x="315.724" y="304" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#176EAA">6.57%</text>
+<rect x="221" y="311" width="71.148" height="14" rx="2" fill="#087F73" stroke="none" stroke-width="1.4"/>
+<text x="300.148" y="323" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#087F73">5.39%</text>
+<text x="32" y="362" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#172B4D">NEAR-USD</text>
+<rect x="221" y="341" width="12.803999999999998" height="14" rx="2" fill="#176EAA" stroke="none" stroke-width="1.4"/>
+<text x="241.804" y="353" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#176EAA">0.97%</text>
+<rect x="221" y="360" width="69.16799999999999" height="14" rx="2" fill="#087F73" stroke="none" stroke-width="1.4"/>
+<text x="298.168" y="372" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#087F73">5.24%</text>
+<text x="32" y="411" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#172B4D">ADA-USD</text>
+<rect x="221" y="390" width="51.348" height="14" rx="2" fill="#176EAA" stroke="none" stroke-width="1.4"/>
+<text x="280.348" y="402" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#176EAA">3.89%</text>
+<rect x="221" y="409" width="68.904" height="14" rx="2" fill="#087F73" stroke="none" stroke-width="1.4"/>
+<text x="297.904" y="421" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#087F73">5.22%</text>
+<text x="32" y="460" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#172B4D">LINK-USD</text>
+<rect x="221" y="439" width="12.803999999999998" height="14" rx="2" fill="#176EAA" stroke="none" stroke-width="1.4"/>
+<text x="241.804" y="451" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#176EAA">0.97%</text>
+<rect x="221" y="458" width="46.068" height="14" rx="2" fill="#087F73" stroke="none" stroke-width="1.4"/>
+<text x="275.068" y="470" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#087F73">3.49%</text>
+<text x="32" y="548" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">NEAR: 4 trades / $3,061.00 vs SOL: 27 trades / $3,149.61. Frequency and size are distinct.</text>
+</svg>
