@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Day 07 — Director’s Commentary"
+title: "🎬 Day 07 — Director’s Commentary"
 permalink: /color-journal/day-07/
 ---
 
