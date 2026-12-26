@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="550" viewBox="0 0 1180 550" role="img" aria-labelledby="title desc"><title id="title">Lifecycle persistence | graceful recreation</title><desc id="desc">Bring up Kafka, ClickHouse, Flink, Grafana; reverse shutdown; retain Kafka, ClickHouse and Grafana named volumes; Flink session job remains idle.</desc><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#51647B"/></marker></defs>
+<rect x="0" y="0" width="1180" height="550" rx="0" fill="#fff" stroke="none" stroke-width="1.4"/>
+<text x="32" y="44" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#172B4D">Lifecycle persistence | graceful recreation</text>
+<text x="32" y="75" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">Stop capture and drain completed windows before shutting down; do not use down -v</text>
+<rect x="32" y="132" width="246" height="105" rx="10" fill="#E8F3FA" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="155.0" y="160" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Kafka</text>
+<text x="155.0" y="186" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Shared network owner</text>
+<text x="155.0" y="209" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Broker ready</text>
+<rect x="322" y="132" width="246" height="105" rx="10" fill="#E5F5EF" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="445.0" y="160" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">ClickHouse</text>
+<text x="445.0" y="186" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">HTTP health check</text>
+<text x="445.0" y="209" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Persistent aggregates</text>
+<rect x="612" y="132" width="246" height="105" rx="10" fill="#E8F3FA" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="735.0" y="160" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Flink</text>
+<text x="735.0" y="186" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">TaskManager ready</text>
+<text x="735.0" y="209" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Session-job runtime</text>
+<rect x="902" y="132" width="246" height="105" rx="10" fill="#FFF3D9" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="1025.0" y="160" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Grafana</text>
+<text x="1025.0" y="186" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">HTTP health check</text>
+<text x="1025.0" y="209" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Persistent configuration</text>
+<text x="32" y="111" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#087F73">START  →</text>
+<line x1="278" y1="184" x2="320" y2="184" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="568" y1="184" x2="610" y2="184" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="858" y1="184" x2="900" y2="184" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="1148" y="270" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#087F73">←  SHUT DOWN</text>
+<rect x="32" y="308" width="246" height="95" rx="10" fill="#E5F5EF" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="155.0" y="336" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Kafka volume</text>
+<text x="155.0" y="362" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Topic metadata retained</text>
+<line x1="155" y1="237" x2="155" y2="306" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="6 5"/>
+<rect x="322" y="308" width="246" height="95" rx="10" fill="#E5F5EF" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="445.0" y="336" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">ClickHouse volume</text>
+<text x="445.0" y="362" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Matching fingerprint</text>
+<line x1="445" y1="237" x2="445" y2="306" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="6 5"/>
+<rect x="612" y="308" width="246" height="95" rx="10" fill="#F2F5F8" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="735.0" y="336" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Flink session</text>
+<text x="735.0" y="362" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">No previous job restored</text>
+<line x1="735" y1="237" x2="735" y2="306" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="6 5"/>
+<rect x="902" y="308" width="246" height="95" rx="10" fill="#E5F5EF" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="1025.0" y="336" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Grafana volume</text>
+<text x="1025.0" y="362" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Dashboard retained</text>
+<line x1="1025" y1="237" x2="1025" y2="306" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="6 5"/>
+<rect x="32" y="451" width="1116" height="71" rx="10" fill="#F2F5F8" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="52" y="480" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#087F73">Fingerprint before = after: 91321326917154459</text>
+<text x="52" y="504" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">All containers recreated; Grafana still presents completed historical data with zero running Flink jobs.</text>
+</svg>

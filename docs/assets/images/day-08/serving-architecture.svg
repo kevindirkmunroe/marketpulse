@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="530" viewBox="0 0 1180 530" role="img" aria-labelledby="title desc"><title id="title">MarketPulse | Analytical serving</title><desc id="desc">Coinbase live trades through Kafka, Flink and ClickHouse to Grafana, while other topics remain outside this job.</desc><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#51647B"/></marker></defs>
+<rect x="0" y="0" width="1180" height="530" rx="0" fill="#fff" stroke="none" stroke-width="1.4"/>
+<text x="32" y="44" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#172B4D">MarketPulse | Analytical serving</text>
+<text x="32" y="75" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">Day 08 adds an independent reader to the working Day 07 pipeline</text>
+<rect x="32" y="122" width="198" height="111" rx="10" fill="#E8F3FA" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="131.0" y="150" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Coinbase connector</text>
+<text x="131.0" y="176" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Exchange WebSocket</text>
+<text x="131.0" y="199" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">20 products</text>
+<rect x="259" y="122" width="199" height="111" rx="10" fill="#E8F3FA" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="358.5" y="150" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Kafka</text>
+<text x="358.5" y="176" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">market.raw.trades</text>
+<text x="358.5" y="199" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Versioned envelopes</text>
+<rect x="487" y="122" width="198" height="111" rx="10" fill="#E5F5EF" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="586.0" y="150" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Flink</text>
+<text x="586.0" y="176" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Match-only parser</text>
+<text x="586.0" y="199" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">10 s keyed windows</text>
+<rect x="714" y="122" width="198" height="111" rx="10" fill="#E5F5EF" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="813.0" y="150" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">ClickHouse</text>
+<text x="813.0" y="176" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">market_activity</text>
+<text x="813.0" y="199" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Persistent MergeTree</text>
+<rect x="941" y="122" width="207" height="111" rx="10" fill="#FFF3D9" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="1044.5" y="150" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Grafana</text>
+<text x="1044.5" y="176" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Ten-panel dashboard</text>
+<text x="1044.5" y="199" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">SQL over HTTP</text>
+<line x1="230" y1="177" x2="257" y2="177" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="458" y1="177" x2="485" y2="177" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="685" y1="177" x2="712" y2="177" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="912" y1="177" x2="939" y2="177" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="32" y="298" width="198" height="93" rx="10" fill="#F2F5F8" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="131.0" y="326" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Raw JSONL</text>
+<text x="131.0" y="352" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Local capture archive</text>
+<line x1="131" y1="233" x2="131" y2="296" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="259" y="298" width="199" height="93" rx="10" fill="#F2F5F8" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="358.5" y="326" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Other topics</text>
+<text x="358.5" y="352" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Operational; orderbook</text>
+<line x1="358" y1="233" x2="358" y2="296" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="487" y="298" width="198" height="93" rx="10" fill="#F2F5F8" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="586.0" y="326" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Console output</text>
+<text x="586.0" y="352" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">ACTIVITY&gt; records</text>
+<line x1="586" y1="233" x2="586" y2="296" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="714" y="298" width="434" height="93" rx="10" fill="#E5F5EF" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="931.0" y="326" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Independent analytical reader</text>
+<text x="931.0" y="352" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Completed results available even with Flink idle</text>
+<path d="M813 233 V264 H931 V296" fill="none" stroke="#51647B" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="32" y="450" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#087F73">Grafana is not in the write path.</text>
+<text x="32" y="480" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Raw events remain in the existing capture / Kafka path; no order-book computation or new streaming state is introduced.</text>
+</svg>

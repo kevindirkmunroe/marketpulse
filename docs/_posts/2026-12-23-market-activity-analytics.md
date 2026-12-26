@@ -163,3 +163,5 @@ I also want to keep the experimentation discipline established on Day 04: the ev
 **Validate the numbers independently before interpreting what they mean. Then ask which measurement would actually change a decision.**
 
 - [🎬 Day 07 — The Difference Between Correct Data and Meaningful Data]({{ '/color-journal/day-07/' | relative_url }})
+
+Next: [Day 08 — From Financial Intelligence to Live Market Visualization]({{ '/devlog/2026/12/25/market-activity-visualization.html' | relative_url }})

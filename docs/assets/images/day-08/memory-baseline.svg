@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="600" viewBox="0 0 1180 600" role="img" aria-labelledby="title desc"><title id="title">Observed local memory footprint</title><desc id="desc">ClickHouse memory decreased from 698.5 to 493.1 MiB; all five services used 2407.3 MiB during and 2475.5 after live capture.</desc><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#51647B"/></marker></defs>
+<rect x="0" y="0" width="1180" height="600" rx="0" fill="#fff" stroke="none" stroke-width="1.4"/>
+<text x="32" y="44" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#172B4D">Observed local memory footprint</text>
+<text x="32" y="75" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">Snapshots only — no controlled resource benchmark</text>
+<text x="32" y="119" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#172B4D">ClickHouse: local memory adjustment</text>
+<text x="32" y="167" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#172B4D">Before</text>
+<rect x="240" y="147" width="700" height="29" rx="4" fill="#F2F5F8" stroke="none" stroke-width="1.4"/>
+<rect x="240" y="147" width="318.3268229166667" height="29" rx="4" fill="#176EAA" stroke="none" stroke-width="1.4"/>
+<text x="573.3268229166667" y="168" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#172B4D">698.5 MiB</text>
+<text x="32" y="220" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#172B4D">After</text>
+<rect x="240" y="200" width="700" height="29" rx="4" fill="#F2F5F8" stroke="none" stroke-width="1.4"/>
+<rect x="240" y="200" width="224.72005208333334" height="29" rx="4" fill="#087F73" stroke="none" stroke-width="1.4"/>
+<text x="479.72005208333337" y="221" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#172B4D">493.1 MiB</text>
+<text x="32" y="273" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#172B4D">Grafana startup</text>
+<rect x="240" y="253" width="700" height="29" rx="4" fill="#F2F5F8" stroke="none" stroke-width="1.4"/>
+<rect x="240" y="253" width="197.23958333333334" height="29" rx="4" fill="#087F73" stroke="none" stroke-width="1.4"/>
+<text x="452.23958333333337" y="274" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#172B4D">432.8 MiB</text>
+<text x="948" y="167" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">1.5 GiB limit</text>
+<text x="32" y="321" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#087F73">−205.4 MiB (−29.4%) immediately observed; CPU unchanged in the paired snapshots.</text>
+<line x1="32" y1="344" x2="1148" y2="344" stroke="#B5C5D2" stroke-width="2"/>
+<text x="32" y="379" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#172B4D">Five-service stack: reported memory during / after capture</text>
+<rect x="32" y="399" width="16" height="14" rx="2" fill="#176EAA" stroke="none" stroke-width="1.4"/>
+<text x="55" y="412" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Grafana</text>
+<rect x="252" y="399" width="16" height="14" rx="2" fill="#087F73" stroke="none" stroke-width="1.4"/>
+<text x="275" y="412" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">ClickHouse</text>
+<rect x="472" y="399" width="16" height="14" rx="2" fill="#80A6CB" stroke="none" stroke-width="1.4"/>
+<text x="495" y="412" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">TaskManager</text>
+<rect x="692" y="399" width="16" height="14" rx="2" fill="#B7C9E5" stroke="none" stroke-width="1.4"/>
+<text x="715" y="412" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">JobManager</text>
+<rect x="912" y="399" width="16" height="14" rx="2" fill="#E6B450" stroke="none" stroke-width="1.4"/>
+<text x="935" y="412" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Kafka</text>
+<text x="32" y="467" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#172B4D">During</text>
+<rect x="151" y="445" width="40.47" height="31" rx="0" fill="#176EAA" stroke="none" stroke-width="1.4"/>
+<rect x="191.47" y="445" width="141.3184" height="31" rx="0" fill="#087F73" stroke="none" stroke-width="1.4"/>
+<rect x="332.7884" y="445" width="187.07080000000002" height="31" rx="0" fill="#80A6CB" stroke="none" stroke-width="1.4"/>
+<rect x="519.8592000000001" y="445" width="120.72840000000002" height="31" rx="0" fill="#B7C9E5" stroke="none" stroke-width="1.4"/>
+<rect x="640.5876000000001" y="445" width="194.0856" height="31" rx="0" fill="#E6B450" stroke="none" stroke-width="1.4"/>
+<text x="845.6732000000001" y="467" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#172B4D">2,407.3 MiB</text>
+<text x="32" y="519" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#172B4D">After</text>
+<rect x="151" y="497" width="41.0664" height="31" rx="0" fill="#176EAA" stroke="none" stroke-width="1.4"/>
+<rect x="192.0664" y="497" width="162.3912" height="31" rx="0" fill="#087F73" stroke="none" stroke-width="1.4"/>
+<rect x="354.45759999999996" y="497" width="183.4072" height="31" rx="0" fill="#80A6CB" stroke="none" stroke-width="1.4"/>
+<rect x="537.8648" y="497" width="121.5236" height="31" rx="0" fill="#B7C9E5" stroke="none" stroke-width="1.4"/>
+<rect x="659.3883999999999" y="497" width="194.65359999999998" height="31" rx="0" fill="#E6B450" stroke="none" stroke-width="1.4"/>
+<text x="865.0419999999999" y="519" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#172B4D">2,475.5 MiB</text>
+<text x="32" y="573" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Docker VM: 9.73 GiB; summed configured service limits: 7,424 MiB. Host/VM overhead not included.</text>
+</svg>

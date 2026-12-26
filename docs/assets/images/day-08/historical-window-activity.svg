@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="514" viewBox="0 0 1180 514" role="img" aria-labelledby="title desc"><title id="title">Historical window activity</title><desc id="desc">Four aligned bar charts show count and traded notional. 06:26:00 contains 186 trades and 38,678.22 USD.</desc><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#51647B"/></marker></defs>
+<rect x="0" y="0" width="1180" height="514" rx="0" fill="#fff" stroke="none" stroke-width="1.4"/>
+<text x="32" y="44" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#172B4D">Historical window activity</text>
+<text x="32" y="75" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">December 24 UTC · each bucket is one 10-second processing-time window</text>
+<text x="32" y="116" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#172B4D">Trade count</text>
+<line x1="87" y1="376.0" x2="574" y2="376.0" stroke="#B5C5D2" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="78" y="381.0" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">0</text>
+<line x1="87" y1="321.5" x2="574" y2="321.5" stroke="#B5C5D2" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="78" y="326.5" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">50</text>
+<line x1="87" y1="267.0" x2="574" y2="267.0" stroke="#B5C5D2" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="78" y="272.0" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">100</text>
+<line x1="87" y1="212.5" x2="574" y2="212.5" stroke="#B5C5D2" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="78" y="217.5" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">150</text>
+<line x1="87" y1="158.0" x2="574" y2="158.0" stroke="#B5C5D2" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="78" y="163.0" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">200</text>
+<rect x="103" y="340.03" width="95" height="35.97" rx="3" fill="#176EAA" stroke="none" stroke-width="1.4"/>
+<text x="150.5" y="331.03" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#172B4D">33</text>
+<text x="150.5" y="400" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">06:25:40</text>
+<rect x="220" y="247.38" width="95" height="128.62" rx="3" fill="#176EAA" stroke="none" stroke-width="1.4"/>
+<text x="267.5" y="238.38" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#172B4D">118</text>
+<text x="267.5" y="400" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">06:25:50</text>
+<rect x="337" y="173.26" width="95" height="202.74" rx="3" fill="#176EAA" stroke="none" stroke-width="1.4"/>
+<text x="384.5" y="164.26" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#172B4D">186</text>
+<text x="384.5" y="400" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">06:26:00</text>
+<rect x="454" y="295.34000000000003" width="95" height="80.66" rx="3" fill="#176EAA" stroke="none" stroke-width="1.4"/>
+<text x="501.5" y="286.34000000000003" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#172B4D">74</text>
+<text x="501.5" y="400" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">06:26:10</text>
+<text x="600" y="116" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#172B4D">Traded notional (USD)</text>
+<line x1="655" y1="376.0" x2="1142" y2="376.0" stroke="#B5C5D2" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="646" y="381.0" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">$0k</text>
+<line x1="655" y1="321.5" x2="1142" y2="321.5" stroke="#B5C5D2" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="646" y="326.5" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">$10k</text>
+<line x1="655" y1="267.0" x2="1142" y2="267.0" stroke="#B5C5D2" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="646" y="272.0" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">$20k</text>
+<line x1="655" y1="212.5" x2="1142" y2="212.5" stroke="#B5C5D2" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="646" y="217.5" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">$30k</text>
+<line x1="655" y1="158.0" x2="1142" y2="158.0" stroke="#B5C5D2" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="646" y="163.0" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">$40k</text>
+<rect x="671" y="367.6816105" width="95" height="8.3183895" rx="3" fill="#087F73" stroke="none" stroke-width="1.4"/>
+<text x="718.5" y="358.6816105" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#172B4D">$1.53k</text>
+<text x="718.5" y="400" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">06:25:40</text>
+<rect x="788" y="306.679488" width="95" height="69.320512" rx="3" fill="#087F73" stroke="none" stroke-width="1.4"/>
+<text x="835.5" y="297.679488" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#172B4D">$12.72k</text>
+<text x="835.5" y="400" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">06:25:50</text>
+<rect x="905" y="165.20370099999997" width="95" height="210.79629900000003" rx="3" fill="#087F73" stroke="none" stroke-width="1.4"/>
+<text x="952.5" y="156.20370099999997" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#172B4D">$38.68k</text>
+<text x="952.5" y="400" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">06:26:00</text>
+<rect x="1022" y="346.258478" width="95" height="29.741521999999996" rx="3" fill="#087F73" stroke="none" stroke-width="1.4"/>
+<text x="1069.5" y="337.258478" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#172B4D">$5.46k</text>
+<text x="1069.5" y="400" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">06:26:10</text>
+<rect x="32" y="437" width="1116" height="55" rx="10" fill="#F2F5F8" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="52" y="471" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#087F73">06:26:00: 45.26% of all trades, 66.25% of traded notional; average trade value = $207.95.</text>
+</svg>

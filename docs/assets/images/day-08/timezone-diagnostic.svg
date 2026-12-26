@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="476" viewBox="0 0 1180 476" role="img" aria-labelledby="title desc"><title id="title">Time-filter diagnostic | eight-hour shift</title><desc id="desc">Actual UTC data and intended query at 06:25 UTC, incorrectly queried range at 14:25 UTC, Pacific conversion.</desc><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#51647B"/></marker></defs>
+<rect x="0" y="0" width="1180" height="476" rx="0" fill="#fff" stroke="none" stroke-width="1.4"/>
+<text x="32" y="44" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#172B4D">Time-filter diagnostic | eight-hour shift</text>
+<text x="32" y="75" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">December 24 UTC — absolute picker values must be interpreted in the correct timezone</text>
+<rect x="32" y="119" width="523" height="155" rx="10" fill="#E5F5EF" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="52" y="150" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#087F73">Intended UTC range</text>
+<text x="52" y="185" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#172B4D">06:25:00 – 06:27:00</text>
+<text x="52" y="217" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">Observed data starts: 06:25:40 – 06:26:10</text>
+<text x="52" y="244" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">Four window starts; 411 eligible trades</text>
+<rect x="625" y="119" width="523" height="155" rx="10" fill="#FFF3D9" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="645" y="150" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#172B4D">Incorrect numeric query range</text>
+<text x="645" y="185" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#172B4D">14:25:00 – 14:27:00 UTC</text>
+<text x="645" y="217" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">Epoch: 1798122300 – 1798122420</text>
+<text x="645" y="244" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">Eight hours later; zero matching rows</text>
+<line x1="555" y1="195" x2="623" y2="195" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="32" y="317" width="1116" height="106" rx="10" fill="#F2F5F8" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="52" y="350" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#087F73">Corrected picker input (Pacific): December 23, 22:25:30–22:26:30</text>
+<text x="52" y="380" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">Equivalent UTC: December 24, 06:25:30–06:26:30; both filter forms returned 411.</text>
+<text x="52" y="404" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Numeric epoch comparison exposed the mismatch; exact underlying UI behavior was not isolated.</text>
+</svg>

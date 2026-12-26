@@ -19,3 +19,4 @@ developed during the MarketPulse project.
 - [Day 05 — Flink Stream Processing: Step-by-Step Guide]({{ '/recipes/day-05-flink-stream-processing/' | relative_url }})
 - [Day 06 — ClickHouse & Flink Analytical Storage]({{ '/recipes/day-06-analytical-storage/' | relative_url }})
 - [Day 07 — Market Activity Analytics]({{ '/recipes/day-07-market-activity-analytics/' | relative_url }})
+- [Day 08 — Market Activity Visualization]({{ '/recipes/day-08-market-activity-visualization/' | relative_url }})

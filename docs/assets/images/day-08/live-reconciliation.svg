@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="535" viewBox="0 0 1180 535" role="img" aria-labelledby="title desc"><title id="title">Five-minute count reconciliation</title><desc id="desc">19,591 captured and delivered, 13,614 market messages, 6,787 matches and 387 analytical rows; 5,977 operational messages excluded.</desc><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#51647B"/></marker></defs>
+<rect x="0" y="0" width="1180" height="535" rx="0" fill="#fff" stroke="none" stroke-width="1.4"/>
+<text x="32" y="44" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#172B4D">Five-minute count reconciliation</text>
+<text x="32" y="75" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">Observed capture: 300.36 seconds · December 26 UTC</text>
+<rect x="32" y="120" width="241" height="115" rx="10" fill="#E8F3FA" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="152.5" y="148" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Coinbase capture</text>
+<text x="152.5" y="174" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">19,591 envelopes</text>
+<text x="152.5" y="197" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">19,591 Kafka deliveries</text>
+<rect x="318" y="120" width="245" height="115" rx="10" fill="#E8F3FA" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="440.5" y="148" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Market topic</text>
+<text x="440.5" y="174" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">13,614 messages</text>
+<text x="440.5" y="197" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">6,787 match events</text>
+<rect x="608" y="120" width="245" height="115" rx="10" fill="#E5F5EF" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="730.5" y="148" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Flink aggregation</text>
+<text x="730.5" y="174" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">6,787 eligible trades</text>
+<text x="730.5" y="197" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">10 s per-product windows</text>
+<rect x="898" y="120" width="250" height="115" rx="10" fill="#E5F5EF" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="1023.0" y="148" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">ClickHouse</text>
+<text x="1023.0" y="174" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">387 analytical rows</text>
+<text x="1023.0" y="197" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">6,787 trades · 20 products</text>
+<line x1="273" y1="177" x2="316" y2="177" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="563" y1="177" x2="606" y2="177" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="853" y1="177" x2="896" y2="177" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="32" y="282" width="241" height="112" rx="10" fill="#F2F5F8" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="152.5" y="310" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Operational topic</text>
+<text x="152.5" y="336" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">5,976 heartbeats</text>
+<text x="152.5" y="359" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">1 subscription confirmation</text>
+<line x1="152" y1="235" x2="152" y2="280" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="318" y="282" width="245" height="112" rx="10" fill="#F2F5F8" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="440.5" y="310" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Filtered market events</text>
+<text x="440.5" y="336" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">6,807 ticker</text>
+<text x="440.5" y="359" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">20 last_match</text>
+<line x1="440" y1="235" x2="440" y2="280" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="608" y="282" width="540" height="112" rx="10" fill="#FFF3D9" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="878.0" y="310" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Persisted session</text>
+<text x="878.0" y="336" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">31 window starts · USD 2,387,021.10</text>
+<text x="878.0" y="359" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">45 + 387 = 432 cumulative analytical rows</text>
+<path d="M1023 235 V280" fill="none" stroke="#51647B" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="32" y="453" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#087F73">6,787 input matches = SUM(trade_count) = 6,787</text>
+<text x="32" y="484" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">No duplicate product/window keys observed. Reconciled counts, not proof of exactly-once recovery.</text>
+</svg>
