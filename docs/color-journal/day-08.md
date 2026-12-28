@@ -4,7 +4,7 @@ title: "Day 08 — Director’s Commentary"
 permalink: /color-journal/day-08/
 ---
 
-## The Difference Between Having Data and Seeing Data
+## 🎬 The Difference Between Having Data and Seeing Data
 
 ### The mental hurdle
 
