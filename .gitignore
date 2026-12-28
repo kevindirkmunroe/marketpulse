@@ -16,6 +16,11 @@ target/
 !.env.example
 *.pem
 *.key
+pwd.txt
+
+# Documentation instructions
+*.zip
+INTEGRATION.md
 
 # IDE
 .idea/
