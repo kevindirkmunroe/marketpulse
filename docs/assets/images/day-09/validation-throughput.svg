@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="464" viewBox="0 0 1180 464" role="img" aria-labelledby="title desc"><title id="title">Validation throughput | two historical workloads</title><desc id="desc">Differential routing throughput for Exchange 6428.38 messages/s and Advanced 1481.53, compared with a proposed 5000 messages/s replay target.</desc><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#51647B"/></marker></defs>
+<rect x="0" y="0" width="1180" height="464" rx="0" fill="#fff" stroke="none" stroke-width="1.4"/>
+<text x="32" y="44" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#172B4D">Validation throughput | two historical workloads</text>
+<text x="32" y="75" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">Offline JSONL regression includes file reading, JSON decoding, routing and validation</text>
+<text x="32" y="187" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#172B4D">Exchange</text>
+<rect x="270" y="158" width="775" height="49" rx="4" fill="#F2F5F8" stroke="none" stroke-width="1.4"/>
+<rect x="270" y="158" width="711.7135000000001" height="49" rx="4" fill="#087F73" stroke="none" stroke-width="1.4"/>
+<text x="994.7135000000001" y="189" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">6,428.38</text>
+<text x="32" y="284" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#172B4D">Advanced Level-2</text>
+<rect x="270" y="255" width="775" height="49" rx="4" fill="#F2F5F8" stroke="none" stroke-width="1.4"/>
+<rect x="270" y="255" width="164.02653571428573" height="49" rx="4" fill="#176EAA" stroke="none" stroke-width="1.4"/>
+<text x="447.0265357142857" y="286" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">1,481.53</text>
+<line x1="823.5714285714286" y1="137" x2="823.5714285714286" y2="331" stroke="#51647B" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="823.5714285714286" y="121" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#51647B">5,000 replay target</text>
+<text x="270.0" y="345" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">0</text>
+<text x="380.7142857142857" y="345" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">1,000</text>
+<text x="491.42857142857144" y="345" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">2,000</text>
+<text x="602.1428571428571" y="345" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">3,000</text>
+<text x="712.8571428571429" y="345" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">4,000</text>
+<text x="823.5714285714286" y="345" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">5,000</text>
+<text x="934.2857142857143" y="345" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">6,000</text>
+<text x="1045.0" y="345" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#51647B">7,000</text>
+<text x="32" y="399" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#087F73">Exchange exceeded the exploratory target; nested Advanced messages did not.</text>
+<text x="32" y="430" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">Not a measured sustained live capacity or service-level agreement.</text>
+</svg>

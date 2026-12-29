@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Coinbase Exchange Ticker",
+  "type": "object",
+  "required": [
+    "type",
+    "product_id",
+    "price"
+  ],
+  "properties": {
+    "type": {
+      "const": "ticker"
+    },
+    "product_id": {
+      "type": "string",
+      "pattern": "^[A-Z0-9]+-[A-Z0-9]+$"
+    },
+    "price": {
+      "type": "string",
+      "minLength": 1
+    },
+    "time": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "side": {
+      "enum": ["buy", "sell"]
+    },
+    "trade_id": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 9223372036854775807
+    },
+    "sequence": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "open_24h": {
+      "type": "string"
+    },
+    "volume_24h": {
+      "type": "string"
+    },
+    "low_24h": {
+      "type": "string"
+    },
+    "high_24h": {
+      "type": "string"
+    },
+    "volume_30d": {
+      "type": "string"
+    },
+    "best_bid": {
+      "type": "string"
+    },
+    "best_bid_size": {
+      "type": "string"
+    },
+    "best_ask": {
+      "type": "string"
+    },
+    "best_ask_size": {
+      "type": "string"
+    },
+    "last_size": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

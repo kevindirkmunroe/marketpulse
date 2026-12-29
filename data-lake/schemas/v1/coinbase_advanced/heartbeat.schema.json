@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Coinbase Advanced Trade Heartbeat",
+  "type": "object",
+  "required": [
+    "channel",
+    "timestamp",
+    "sequence_num",
+    "events"
+  ],
+  "properties": {
+    "channel": {
+      "const": "heartbeats"
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "sequence_num": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "events": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "current_time",
+          "heartbeat_counter"
+        ],
+        "properties": {
+          "current_time": {
+            "type": "string",
+            "minLength": 1
+          },
+          "heartbeat_counter": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": true
+}

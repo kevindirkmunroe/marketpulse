@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="533" viewBox="0 0 1180 533" role="img" aria-labelledby="title desc"><title id="title">Numeric representation | downstream compatibility</title><desc id="desc">Strings are validated using exact decimal parsing and finite checks, and trade ID must be an actual integer; examples of accepted and rejected inputs.</desc><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#51647B"/></marker></defs>
+<rect x="0" y="0" width="1180" height="533" rx="0" fill="#fff" stroke="none" stroke-width="1.4"/>
+<text x="32" y="44" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#172B4D">Numeric representation | downstream compatibility</text>
+<text x="32" y="75" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">Preserve the original JSON representation; do not coerce values to pass validation</text>
+<rect x="32" y="115" width="546" height="298" rx="10" fill="#E5F5EF" stroke="#B5C5D2" stroke-width="1.4"/>
+<rect x="602" y="115" width="546" height="298" rx="10" fill="#FFF3D9" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="52" y="149" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#087F73">Accepted examples</text>
+<text x="622" y="149" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#172B4D">Rejected examples</text>
+<text x="52" y="188" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#172B4D">&quot;59.91&quot;</text>
+<text x="52" y="211" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Positive decimal string</text>
+<text x="52" y="246" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#172B4D">&quot;5.991e1&quot;</text>
+<text x="52" y="269" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Scientific notation</text>
+<text x="52" y="304" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#172B4D">&quot;0.00000001&quot;</text>
+<text x="52" y="327" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Small positive trade size</text>
+<text x="52" y="362" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#172B4D">368188810</text>
+<text x="52" y="385" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Actual integer trade ID</text>
+<text x="622" y="188" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#172B4D">59.91</text>
+<text x="622" y="211" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">JSON number, not decimal string</text>
+<text x="622" y="246" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#172B4D">&quot;NaN&quot; / &quot;Infinity&quot;</text>
+<text x="622" y="269" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Non-finite decimal</text>
+<text x="622" y="304" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#172B4D">&quot;1_000&quot;</text>
+<text x="622" y="327" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Python Decimal accepts; contract rejects</text>
+<text x="622" y="362" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#172B4D">368188810.0</text>
+<text x="622" y="385" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Float representation, not integer</text>
+<text x="32" y="456" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#087F73">Python Decimal  →  original JSON string  →  Java BigDecimal</text>
+<text x="32" y="487" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">The rules narrow representation risk; end-to-end decimal precision/scale limits remain to be tested.</text>
+</svg>

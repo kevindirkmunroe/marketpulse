@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Coinbase Exchange Subscriptions",
+  "type": "object",
+  "required": ["type", "channels"],
+  "properties": {
+    "type": {
+      "const": "subscriptions"
+    },
+    "channels": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "product_ids"],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "product_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[A-Z0-9]+-[A-Z0-9]+$"
+            }
+          }
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": true
+}

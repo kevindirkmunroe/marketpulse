@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="535" viewBox="0 0 1180 535" role="img" aria-labelledby="title desc"><title id="title">MarketPulse | Ingestion quality boundary</title><desc id="desc">Raw capture and profiling precede routing; successful routing and validation publish the original envelope, and failure publishes diagnostic DLQ then stops.</desc><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#51647B"/></marker></defs>
+<rect x="0" y="0" width="1180" height="535" rx="0" fill="#fff" stroke="none" stroke-width="1.4"/>
+<text x="32" y="44" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#172B4D">MarketPulse | Ingestion quality boundary</text>
+<text x="32" y="75" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">Day 09 — preserve the observation, validate before publishing to the normal topics</text>
+<rect x="32" y="120" width="235" height="104" rx="10" fill="#E8F3FA" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="149.5" y="148" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Source message</text>
+<text x="149.5" y="174" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Decoded WebSocket JSON</text>
+<text x="149.5" y="197" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Exchange / Advanced</text>
+<rect x="314" y="120" width="250" height="104" rx="10" fill="#F2F5F8" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="439.0" y="148" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Raw capture + profile</text>
+<text x="439.0" y="174" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Preserve original payload</text>
+<text x="439.0" y="197" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Count observed input</text>
+<rect x="611" y="120" width="250" height="104" rx="10" fill="#E8F3FA" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="736.0" y="148" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">MessageRouter</text>
+<text x="736.0" y="174" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Versioned envelope</text>
+<text x="736.0" y="197" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Topic and key selection</text>
+<rect x="908" y="120" width="240" height="104" rx="10" fill="#E5F5EF" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="1028.0" y="148" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">ContractValidator</text>
+<text x="1028.0" y="174" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Schema + semantics</text>
+<text x="1028.0" y="197" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Valid routed envelopes</text>
+<line x1="267" y1="172" x2="312" y2="172" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="564" y1="172" x2="609" y2="172" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="861" y1="172" x2="906" y2="172" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="908" y="292" width="240" height="112" rx="10" fill="#E5F5EF" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="1028.0" y="320" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Normal Kafka topics</text>
+<text x="1028.0" y="346" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Trade / orderbook</text>
+<text x="1028.0" y="369" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Operational</text>
+<line x1="1028" y1="224" x2="1028" y2="290" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="1040" y="260" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#087F73">Pass</text>
+<rect x="314" y="292" width="250" height="112" rx="10" fill="#FFF3D9" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="439.0" y="320" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">market.dlq</text>
+<text x="439.0" y="346" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Original payload + errors</text>
+<text x="439.0" y="369" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Kafka enqueue, then stop</text>
+<path d="M736 224 V258 H439 V290" fill="none" stroke="#51647B" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="580" y="249" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#51647B">Routing reject</text>
+<path d="M908 217 H890 V276 H564 V347" fill="none" stroke="#51647B" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="650" y="299" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#51647B">Contract reject</text>
+<text x="32" y="460" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#087F73">Boundary rule: do not repair or silently discard invalid messages.</text>
+<text x="32" y="490" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">Both sources use ValidatedRouter with Kafka enabled; file-only capture stays raw.</text>
+</svg>

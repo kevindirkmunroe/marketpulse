@@ -12,10 +12,10 @@ from ingestion.producers.file_sink import FileSink
 from ingestion.producers.kafka_sink import KafkaSink
 
 from ingestion.producers.message_router import (
-    MessageRouter,
     EXCHANGE_SOURCE,
     DLQ_TOPIC
 )
+from ingestion.producers.validated_router import ValidatedRouter
 
 from ingestion.profiling.profiler import StreamProfiler
 
@@ -111,7 +111,7 @@ async def stream(
 
             kafka_sink = KafkaSink(kafka_config)
 
-            router = MessageRouter()
+            router = ValidatedRouter()
 
             poll_task = asyncio.create_task(
                 kafka_sink.poll_loop(stop_event)
@@ -177,10 +177,18 @@ async def stream(
                             )
 
                             if routed.topic == DLQ_TOPIC:
+                                failure_stage = routed.payload["failure_stage"]
+                                errors = routed.payload["errors"]
+
+                                error_details = "; ".join(
+                                    f"{error['code']} at {error['path']}: "
+                                    f"{error['message']}"
+                                    for error in errors
+                                )
 
                                 raise RuntimeError(
-                                    "Message routing failed: "
-                                    f"{routed.payload.get('routing_error')}"
+                                    f"Message rejected during {failure_stage}: "
+                                    f"{error_details}"
                                 )
 
                             if kafka_sink.failed > 0:

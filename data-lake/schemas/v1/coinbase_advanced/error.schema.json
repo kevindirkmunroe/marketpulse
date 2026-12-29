@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Coinbase Advanced Trade Error",
+  "type": "object",
+  "anyOf": [
+    {
+      "required": ["type"],
+      "properties": {
+        "type": {
+          "const": "error"
+        }
+      }
+    },
+    {
+      "required": ["channel"],
+      "properties": {
+        "channel": {
+          "const": "error"
+        }
+      }
+    }
+  ],
+  "properties": {
+    "message": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

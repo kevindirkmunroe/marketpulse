@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="539" viewBox="0 0 1180 539" role="img" aria-labelledby="title desc"><title id="title">Live topic reconciliation</title><desc id="desc">Four live captures 9427 messages, split 1550 trade-topic, 6653 orderbook and 1224 operational, all acknowledged with no DLQ.</desc><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#51647B"/></marker></defs>
+<rect x="0" y="0" width="1180" height="539" rx="0" fill="#fff" stroke="none" stroke-width="1.4"/>
+<text x="32" y="44" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#172B4D">Live topic reconciliation</text>
+<text x="32" y="75" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">Kafka end-offset changes agree exactly with producer delivery summaries</text>
+<rect x="32" y="116" width="289" height="122" rx="10" fill="#E8F3FA" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="176.5" y="144" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">4 live captures</text>
+<text x="176.5" y="170" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">9,427 observed messages</text>
+<text x="176.5" y="193" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">9,427 delivered</text>
+<text x="176.5" y="216" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">0 failed / rejected / pending</text>
+<path d="M321 177 H408 V154 H461" fill="none" stroke="#51647B" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M408 177 V271 H461" fill="none" stroke="#51647B" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M408 271 V387 H461" fill="none" stroke="#51647B" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="463" y="104" width="330" height="98" rx="10" fill="#E5F5EF" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="628.0" y="132" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">market.raw.trades</text>
+<text x="628.0" y="158" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">1,550 messages · 735 live matches</text>
+<rect x="463" y="221" width="330" height="98" rx="10" fill="#E5F5EF" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="628.0" y="249" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">market.raw.orderbook</text>
+<text x="628.0" y="275" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">6,653 messages · 40 snapshots</text>
+<rect x="463" y="337" width="330" height="98" rx="10" fill="#E5F5EF" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="628.0" y="365" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">market.operational</text>
+<text x="628.0" y="391" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">1,224 messages</text>
+<rect x="868" y="173" width="280" height="150" rx="10" fill="#FFF3D9" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="1008.0" y="201" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">market.dlq</text>
+<text x="1008.0" y="227" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">0 live rejects</text>
+<text x="1008.0" y="250" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">4 intentional test records</text>
+<text x="1008.0" y="273" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">separate fault experiments</text>
+<text x="32" y="482" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#087F73">9,427 = 1,550 + 6,653 + 1,224. DLQ test traffic is excluded from this sum.</text>
+</svg>

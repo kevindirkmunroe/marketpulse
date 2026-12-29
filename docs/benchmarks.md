@@ -9,3 +9,4 @@ title: Benchmarks
 - [Day 06 — Analytical Storage: Engineering Findings]({{ '/benchmarks/day-06-analytical-storage/' | relative_url }})
 - [Day 07 — Market Activity Analytics: Engineering Findings]({{ '/benchmarks/day-07-market-activity-analytics/' | relative_url }})
 - [Day 08 — Market Activity Visualization: Engineering Findings]({{ '/benchmarks/day-08-market-activity-visualization/' | relative_url }})
+- [Day 09 — Data Contracts and Validation: Engineering Findings]({{ '/benchmarks/day-09-data-contracts-and-validation/' | relative_url }})

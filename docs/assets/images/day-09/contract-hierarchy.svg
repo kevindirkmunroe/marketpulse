@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="592" viewBox="0 0 1180 592" role="img" aria-labelledby="title desc"><title id="title">Contract hierarchy | version 1</title><desc id="desc">The two sources share an envelope but have distinct event-specific structures and financial validation rules.</desc><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#51647B"/></marker></defs>
+<rect x="0" y="0" width="1180" height="592" rx="0" fill="#fff" stroke="none" stroke-width="1.4"/>
+<text x="32" y="44" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#172B4D">Contract hierarchy | version 1</text>
+<text x="32" y="75" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">One envelope contract, source-specific payloads, semantic checks after schema validation</text>
+<rect x="375" y="108" width="430" height="108" rx="10" fill="#E8F3FA" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="590.0" y="136" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Envelope schema</text>
+<text x="590.0" y="162" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">schema_version • source • ingested_at</text>
+<text x="590.0" y="185" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">payload object</text>
+<path d="M590 216 V246 H290 V275" fill="none" stroke="#51647B" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M590 216 V246 H890 V275" fill="none" stroke="#51647B" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="32" y="277" width="516" height="122" rx="10" fill="#E5F5EF" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="290.0" y="305" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Coinbase Exchange</text>
+<text x="290.0" y="331" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">type: match / last_match / ticker</text>
+<text x="290.0" y="354" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">heartbeat / subscriptions / error</text>
+<text x="290.0" y="377" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Trade schema: positive price and size</text>
+<rect x="632" y="277" width="516" height="122" rx="10" fill="#E5F5EF" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="890.0" y="305" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Coinbase Advanced</text>
+<text x="890.0" y="331" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">channel: l2_data / heartbeats / subscriptions</text>
+<text x="890.0" y="354" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">error; nested snapshot or update</text>
+<text x="890.0" y="377" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Level-2 schema: updates[] with price levels</text>
+<line x1="290" y1="399" x2="290" y2="429" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="890" y1="399" x2="890" y2="429" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="32" y="431" width="516" height="95" rx="10" fill="#F2F5F8" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="290.0" y="459" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Trade semantics</text>
+<text x="290.0" y="485" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Strict integral trade ID; finite decimal strings</text>
+<rect x="632" y="431" width="516" height="95" rx="10" fill="#F2F5F8" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="890.0" y="459" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Order-book semantics</text>
+<text x="890.0" y="485" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Validate every nested level; quantity may be zero</text>
+<text x="32" y="566" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">Dispatch on source plus event type/channel; unsupported contract → failure.</text>
+</svg>

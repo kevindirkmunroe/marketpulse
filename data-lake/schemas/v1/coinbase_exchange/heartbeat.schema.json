@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Coinbase Exchange Heartbeat",
+  "type": "object",
+  "required": [
+    "type",
+    "product_id",
+    "sequence",
+    "last_trade_id",
+    "time"
+  ],
+  "properties": {
+    "type": {
+      "const": "heartbeat"
+    },
+    "product_id": {
+      "type": "string",
+      "pattern": "^[A-Z0-9]+-[A-Z0-9]+$"
+    },
+    "sequence": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "last_trade_id": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "time": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "additionalProperties": true
+}

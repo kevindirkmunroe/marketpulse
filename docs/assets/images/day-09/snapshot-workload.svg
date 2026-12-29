@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="514" viewBox="0 0 1180 514" role="img" aria-labelledby="title desc"><title id="title">Level-2 snapshot workload</title><desc id="desc">Independent Advanced capture: snapshots 20 of 3625 messages, 167249 of 191806 nested levels, 18119925 of 21305799 raw bytes.</desc><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#51647B"/></marker></defs>
+<rect x="0" y="0" width="1180" height="514" rx="0" fill="#fff" stroke="none" stroke-width="1.4"/>
+<text x="32" y="44" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#172B4D">Level-2 snapshot workload</text>
+<text x="32" y="75" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">Independent Advanced live capture — message count alone hides the initialization burst</text>
+<text x="32" y="125" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#172B4D">Observed messages</text>
+<text x="1148" y="125" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">20 snapshots / 3,625 messages</text>
+<rect x="32" y="142" width="1116" height="39" rx="4" fill="#F2F5F8" stroke="none" stroke-width="1.4"/>
+<rect x="32" y="142" width="6.157241379310345" height="39" rx="2" fill="#087F73" stroke="none" stroke-width="1.4"/>
+<text x="1148" y="207" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#087F73">0.55% attributable to snapshots</text>
+<text x="32" y="229" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#172B4D">Price-level records</text>
+<text x="1148" y="229" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">167,249 snapshot levels / 191,806 total levels</text>
+<rect x="32" y="246" width="1116" height="39" rx="4" fill="#F2F5F8" stroke="none" stroke-width="1.4"/>
+<rect x="32" y="246" width="973.1180672137472" height="39" rx="2" fill="#087F73" stroke="none" stroke-width="1.4"/>
+<text x="1148" y="311" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#087F73">87.20% attributable to snapshots</text>
+<text x="32" y="333" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#172B4D">Raw payload bytes</text>
+<text x="1148" y="333" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">18,119,925 snapshot bytes / 21,305,799 total bytes</text>
+<rect x="32" y="350" width="1116" height="39" rx="4" fill="#F2F5F8" stroke="none" stroke-width="1.4"/>
+<rect x="32" y="350" width="949.1235836778523" height="39" rx="2" fill="#087F73" stroke="none" stroke-width="1.4"/>
+<text x="1148" y="415" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#087F73">85.05% attributable to snapshots</text>
+<text x="32" y="466" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">One maximum payload was 4,342,480 bytes; BTC snapshot contained 39,297 levels.</text>
+</svg>

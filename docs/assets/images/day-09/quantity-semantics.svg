@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="490" viewBox="0 0 1180 490" role="img" aria-labelledby="title desc"><title id="title">Same numeric zero, different business meaning</title><desc id="desc">Zero trade size is invalid; zero orderbook new quantity removes a price level, positive quantity sets a level.</desc><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#51647B"/></marker></defs>
+<rect x="0" y="0" width="1180" height="490" rx="0" fill="#fff" stroke="none" stroke-width="1.4"/>
+<text x="32" y="44" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#172B4D">Same numeric zero, different business meaning</text>
+<text x="32" y="75" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">Structural validity alone cannot express every market-data rule</text>
+<rect x="32" y="116" width="530" height="119" rx="10" fill="#E8F3FA" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="297.0" y="144" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Executed match</text>
+<text x="297.0" y="170" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">price = &quot;59.91&quot;</text>
+<text x="297.0" y="193" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">size = &quot;0&quot;</text>
+<rect x="618" y="116" width="530" height="119" rx="10" fill="#E8F3FA" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="883.0" y="144" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Level-2 update</text>
+<text x="883.0" y="170" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">price_level = &quot;50.65&quot;</text>
+<text x="883.0" y="193" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">new_quantity = &quot;0&quot;</text>
+<line x1="297" y1="235" x2="297" y2="278" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="883" y1="235" x2="883" y2="278" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="32" y="280" width="530" height="104" rx="10" fill="#FFF3D9" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="297.0" y="308" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">REJECT</text>
+<text x="297.0" y="334" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">No executed quantity; trade size must be &gt; 0</text>
+<rect x="618" y="280" width="530" height="104" rx="10" fill="#E5F5EF" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="883.0" y="308" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">ACCEPT</text>
+<text x="883.0" y="334" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Remove the bid at that price; quantity must be ≥ 0</text>
+<text x="32" y="435" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#087F73">Both require a finite, positive price. Field meaning determines the allowed quantity.</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="580" viewBox="0 0 1180 580" role="img" aria-labelledby="title desc"><title id="title">Controlled failure | archive, diagnose, stop</title><desc id="desc">Invalid source event is captured, routed to DLQ and throws RuntimeError, then nested cleanup closes raw sink, stops polling, flushes Kafka and writes summary. Verified in Exchange controlled failure.</desc><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#51647B"/></marker></defs>
+<rect x="0" y="0" width="1180" height="580" rx="0" fill="#fff" stroke="none" stroke-width="1.4"/>
+<text x="32" y="44" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#172B4D">Controlled failure | archive, diagnose, stop</text>
+<text x="32" y="75" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">The real Exchange connector is exercised with a controlled WebSocket and a live Kafka broker</text>
+<rect x="32" y="113" width="255" height="109" rx="10" fill="#FFF3D9" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="159.5" y="141" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Invalid first message</text>
+<text x="159.5" y="167" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Negative trade price</text>
+<text x="159.5" y="190" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Synthetic marker</text>
+<rect x="319" y="113" width="255" height="109" rx="10" fill="#E8F3FA" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="446.5" y="141" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Raw capture</text>
+<text x="446.5" y="167" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">1 original record</text>
+<text x="446.5" y="190" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Profiler observes 1 event</text>
+<rect x="606" y="113" width="255" height="109" rx="10" fill="#FFF3D9" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="733.5" y="141" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">DLQ enqueue</text>
+<text x="733.5" y="167" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Validation error + payload</text>
+<text x="733.5" y="190" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Normal offsets unchanged</text>
+<rect x="893" y="113" width="255" height="109" rx="10" fill="#FFF3D9" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="1020.5" y="141" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Raise RuntimeError</text>
+<text x="1020.5" y="167" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Stop consuming</text>
+<text x="1020.5" y="190" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Sentinel not processed</text>
+<line x1="287" y1="167" x2="317" y2="167" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="574" y1="167" x2="604" y2="167" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="861" y1="167" x2="891" y2="167" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M1020 222 V248 H160 V277" fill="none" stroke="#51647B" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="32" y="279" width="255" height="102" rx="10" fill="#E5F5EF" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="159.5" y="307" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Close FileSink</text>
+<text x="159.5" y="333" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Raw data preserved</text>
+<line x1="287" y1="330" x2="317" y2="330" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="319" y="279" width="255" height="102" rx="10" fill="#E5F5EF" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="446.5" y="307" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Stop poll task</text>
+<text x="446.5" y="333" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Await termination</text>
+<line x1="574" y1="330" x2="604" y2="330" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="606" y="279" width="255" height="102" rx="10" fill="#E5F5EF" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="733.5" y="307" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Flush Kafka</text>
+<text x="733.5" y="333" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">1 delivered; 0 pending</text>
+<line x1="861" y1="330" x2="891" y2="330" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="893" y="279" width="255" height="102" rx="10" fill="#E5F5EF" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="1020.5" y="307" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Write summary</text>
+<text x="1020.5" y="333" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">capture_completed=false</text>
+<rect x="32" y="418" width="1116" height="112" rx="10" fill="#F2F5F8" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="52" y="448" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#087F73">Verified: controlled failure + expected exception + broker partition 0, offset 3.</text>
+<text x="52" y="478" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">One match-shaped input observed; zero normal trade messages produced.</text>
+<text x="52" y="503" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Cleanup attempts are not guarantees of delivery if Kafka itself is unavailable.</text>
+</svg>

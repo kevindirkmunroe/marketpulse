@@ -20,3 +20,4 @@ developed during the MarketPulse project.
 - [Day 06 — ClickHouse & Flink Analytical Storage]({{ '/recipes/day-06-analytical-storage/' | relative_url }})
 - [Day 07 — Market Activity Analytics]({{ '/recipes/day-07-market-activity-analytics/' | relative_url }})
 - [Day 08 — Market Activity Visualization]({{ '/recipes/day-08-market-activity-visualization/' | relative_url }})
+- [Day 09 — Data Contracts and Validation]({{ '/recipes/day-09-data-contracts-and-validation/' | relative_url }})
