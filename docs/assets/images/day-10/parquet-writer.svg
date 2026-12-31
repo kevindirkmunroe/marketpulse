@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="450" viewBox="0 0 1180 450" role="img" aria-labelledby="title desc"><title id="title">Bounded Parquet writer | publish only after close</title><desc id="desc">Rows and payload byte thresholds bound batching. Write to temporary file then close and publish without overwriting. Crash durability remains untested.</desc><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#51647B"/></marker></defs>
+<rect x="0" y="0" width="1180" height="450" rx="0" fill="#fff" stroke="none" stroke-width="1.4"/>
+<text x="32" y="44" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#172B4D">Bounded Parquet writer | publish only after close</text>
+<text x="32" y="75" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">Local file construction is a separate correctness boundary from S3 transport</text>
+<rect x="32" y="118" width="244" height="128" rx="10" fill="#E8F3FA" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="154.0" y="146" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Accumulate rows</text>
+<text x="154.0" y="172" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">≤ 1,000 rows target</text>
+<text x="154.0" y="195" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">≤ 16 MiB payload target</text>
+<text x="154.0" y="218" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Oversized row stands alone</text>
+<rect x="335" y="118" width="244" height="128" rx="10" fill="#E8F3FA" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="457.0" y="146" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Flush a row group</text>
+<text x="457.0" y="172" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Explicit Arrow schema</text>
+<text x="457.0" y="195" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Validate table</text>
+<text x="457.0" y="218" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Write to temporary file</text>
+<rect x="638" y="118" width="220" height="128" rx="10" fill="#E5F5EF" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="748.0" y="146" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Close writer</text>
+<text x="748.0" y="172" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Complete footer</text>
+<text x="748.0" y="195" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Reject empty output</text>
+<rect x="918" y="118" width="230" height="128" rx="10" fill="#E5F5EF" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="1033.0" y="146" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Publish file</text>
+<text x="1033.0" y="172" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">No-overwrite hard link</text>
+<text x="1033.0" y="195" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Clean temporary path</text>
+<line x1="276" y1="182" x2="333" y2="182" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="579" y1="182" x2="636" y2="182" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="858" y1="182" x2="916" y2="182" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="335" y="300" width="523" height="90" rx="10" fill="#FFF3D9" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="596.5" y="328" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">If conversion fails</text>
+<text x="596.5" y="354" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">No final file intended; temporary cleanup attempted</text>
+<path d="M457 246 V298" fill="none" stroke="#51647B" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M748 246 V298" fill="none" stroke="#51647B" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="32" y="427" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">Not a bound on process RSS; power-loss durability and orphan cleanup not proven.</text>
+</svg>

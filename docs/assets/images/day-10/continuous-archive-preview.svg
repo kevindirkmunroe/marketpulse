@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="525" viewBox="0 0 1180 525" role="img" aria-labelledby="title desc"><title id="title">Continuous archival | design sketch, not a deployed system</title><desc id="desc">Future service plans a durable range intent, builds staged files, verifies conditional S3 writes, publishes committed manifest, commits contiguous Kafka offset, and recovers after crashes.</desc><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#51647B"/></marker></defs>
+<rect x="0" y="0" width="1180" height="525" rx="0" fill="#fff" stroke="none" stroke-width="1.4"/>
+<text x="32" y="44" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#172B4D">Continuous archival | design sketch, not a deployed system</text>
+<text x="32" y="75" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">Partition-aware consumer, durable manifest and idempotent publication</text>
+<rect x="32" y="115" width="220" height="109" rx="10" fill="#E8F3FA" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="142.0" y="143" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Kafka consumer</text>
+<text x="142.0" y="169" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Independent group</text>
+<text x="142.0" y="192" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Partition assignments</text>
+<rect x="302" y="115" width="250" height="109" rx="10" fill="#FFF3D9" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="427.0" y="143" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Durable range intent</text>
+<text x="427.0" y="169" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Own claim + fixed identity</text>
+<text x="427.0" y="192" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Fence stale owners</text>
+<rect x="602" y="115" width="250" height="109" rx="10" fill="#F2F5F8" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="727.0" y="143" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Local spool + Parquet</text>
+<text x="727.0" y="169" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Bound rows / bytes / time</text>
+<text x="727.0" y="192" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Repeatable range identity</text>
+<rect x="902" y="115" width="246" height="109" rx="10" fill="#E5F5EF" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="1025.0" y="143" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">S3 conditional PUT</text>
+<text x="1025.0" y="169" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Verify objects and checksums</text>
+<line x1="252" y1="169" x2="300" y2="169" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="552" y1="169" x2="600" y2="169" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="852" y1="169" x2="900" y2="169" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="902" y="319" width="246" height="109" rx="10" fill="#E5F5EF" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="1025.0" y="347" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Publish manifest</text>
+<text x="1025.0" y="373" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Verified files visible</text>
+<text x="1025.0" y="396" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Complete range</text>
+<rect x="602" y="319" width="250" height="109" rx="10" fill="#E5F5EF" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="727.0" y="347" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Commit offsets</text>
+<text x="727.0" y="373" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Advance only contiguous</text>
+<text x="727.0" y="396" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">verified durable range</text>
+<rect x="302" y="319" width="250" height="109" rx="10" fill="#FFF3D9" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="427.0" y="347" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Recovery</text>
+<text x="427.0" y="373" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Resume existing intent</text>
+<text x="427.0" y="396" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Reconcile S3 + manifest</text>
+<line x1="1025" y1="224" x2="1025" y2="317" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="902" y1="373" x2="854" y2="373" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="602" y1="373" x2="554" y2="373" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="6 5"/>
+<line x1="427" y1="319" x2="427" y2="226" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="6 5"/>
+<text x="32" y="478" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#087F73">Test crash windows, rebalance, retention gaps, S3 failures, and bounded resource use.</text>
+</svg>

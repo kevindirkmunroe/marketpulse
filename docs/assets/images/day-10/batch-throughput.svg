@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="473" viewBox="0 0 1180 473" role="img" aria-labelledby="title desc"><title id="title">Message complexity affects conversion cost</title><desc id="desc">Exchange 57,982.89 rows/s with max batch payload 336803 bytes; Advanced 27,852.08 rows/s with max batch payload 16254699 bytes.</desc><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#51647B"/></marker></defs>
+<rect x="0" y="0" width="1180" height="473" rx="0" fill="#fff" stroke="none" stroke-width="1.4"/>
+<text x="32" y="44" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#172B4D">Message complexity affects conversion cost</text>
+<text x="32" y="75" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">Measured conversion throughput; batching uses row and payload-byte limits</text>
+<text x="32" y="163" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#172B4D">Exchange</text>
+<rect x="220" y="143" width="380" height="37" rx="4" fill="#F2F5F8" stroke="none" stroke-width="1.4"/>
+<rect x="220" y="143" width="367.22497" height="37" rx="4" fill="#087F73" stroke="none" stroke-width="1.4"/>
+<text x="220" y="205" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#087F73">57,982.89 rows/s</text>
+<rect x="694" y="143" width="420" height="37" rx="4" fill="#F2F5F8" stroke="none" stroke-width="1.4"/>
+<rect x="694" y="143" width="8.431509733200073" height="37" rx="4" fill="#176EAA" stroke="none" stroke-width="1.4"/>
+<text x="694" y="205" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#176EAA">0.32 / 16 MiB</text>
+<text x="32" y="275" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#172B4D">Advanced</text>
+<rect x="220" y="255" width="380" height="37" rx="4" fill="#F2F5F8" stroke="none" stroke-width="1.4"/>
+<rect x="220" y="255" width="176.39650666666668" height="37" rx="4" fill="#087F73" stroke="none" stroke-width="1.4"/>
+<text x="220" y="317" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#087F73">27,852.08 rows/s</text>
+<rect x="694" y="255" width="420" height="37" rx="4" fill="#F2F5F8" stroke="none" stroke-width="1.4"/>
+<rect x="694" y="255" width="406.91933512687683" height="37" rx="4" fill="#176EAA" stroke="none" stroke-width="1.4"/>
+<text x="694" y="317" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#176EAA">15.50 / 16 MiB</text>
+<text x="220" y="120" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#51647B">Conversion rate (0–60k rows/s)</text>
+<text x="694" y="120" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#51647B">Largest batch payload (0–16 MiB)</text>
+<text x="32" y="398" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#172B4D">58 row groups for Exchange; 104 for Advanced (one more than row-only minimum).</text>
+<text x="32" y="431" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">Payload-byte threshold protects against large snapshots; not a full memory benchmark.</text>
+</svg>

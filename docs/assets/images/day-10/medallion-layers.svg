@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="360" viewBox="0 0 1180 360" role="img" aria-labelledby="title desc"><title id="title">Bronze today; Silver and Gold later</title><desc id="desc">Bronze stores source payload and provenance; future Silver normalization and Gold analytical features are not implemented.</desc><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#51647B"/></marker></defs>
+<rect x="0" y="0" width="1180" height="360" rx="0" fill="#fff" stroke="none" stroke-width="1.4"/>
+<text x="32" y="44" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#172B4D">Bronze today; Silver and Gold later</text>
+<text x="32" y="75" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">Keep original observations available as downstream schemas evolve</text>
+<rect x="32" y="125" width="338" height="146" rx="10" fill="#E5F5EF" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="201.0" y="153" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">BRONZE  •  implemented</text>
+<text x="201.0" y="179" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Original decoded payload JSON</text>
+<text x="201.0" y="202" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">UTC ingestion time + provenance</text>
+<text x="201.0" y="225" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Parquet + verified S3 objects</text>
+<rect x="421" y="125" width="338" height="146" rx="10" fill="#F2F5F8" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="590.0" y="153" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">SILVER  •  planned</text>
+<text x="590.0" y="179" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Typed trade prices and quantities</text>
+<text x="590.0" y="202" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Flatten order-book updates</text>
+<text x="590.0" y="225" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Explicit validity / deduplication</text>
+<rect x="810" y="125" width="338" height="146" rx="10" fill="#F2F5F8" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="979.0" y="153" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">GOLD  •  planned</text>
+<text x="979.0" y="179" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Business-ready aggregates</text>
+<text x="979.0" y="202" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Risk / liquidity features</text>
+<text x="979.0" y="225" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Historical analytical datasets</text>
+<line x1="370" y1="198" x2="419" y2="198" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="6 5"/>
+<line x1="759" y1="198" x2="808" y2="198" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="6 5"/>
+<text x="32" y="320" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#087F73">Bronze is a source of evidence, not a claim that every historical event is valid.</text>
+</svg>

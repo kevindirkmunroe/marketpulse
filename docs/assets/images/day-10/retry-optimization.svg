@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="458" viewBox="0 0 1180 458" role="img" aria-labelledby="title desc"><title id="title">Idempotent retry | metadata-first saves work</title><desc id="desc">PUT-first two-object retry 9.360 seconds, HEAD-first 0.201 seconds; same-size conflict 3.358 vs 0.157 seconds.</desc><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#51647B"/></marker></defs>
+<rect x="0" y="0" width="1180" height="458" rx="0" fill="#fff" stroke="none" stroke-width="1.4"/>
+<text x="32" y="44" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#172B4D">Idempotent retry | metadata-first saves work</text>
+<text x="32" y="75" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">Single observed runs; application timing, not a network throughput benchmark</text>
+<text x="32" y="132" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#172B4D">Identical retry (two files)</text>
+<text x="32" y="172" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">PUT-first</text>
+<rect x="190" y="149" width="767.52" height="30" rx="3" fill="#176EAA" stroke="none" stroke-width="1.4"/>
+<text x="967.52" y="171" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#172B4D">9.360 s</text>
+<text x="32" y="211" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">HEAD-first</text>
+<rect x="190" y="188" width="16.482" height="30" rx="3" fill="#087F73" stroke="none" stroke-width="1.4"/>
+<text x="216.482" y="210" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#172B4D">0.201 s</text>
+<text x="32" y="262" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#172B4D">Same-size conflict (one file)</text>
+<text x="32" y="302" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">PUT-first</text>
+<rect x="190" y="279" width="275.356" height="30" rx="3" fill="#176EAA" stroke="none" stroke-width="1.4"/>
+<text x="475.356" y="301" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#172B4D">3.358 s</text>
+<text x="32" y="341" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">HEAD-first</text>
+<rect x="190" y="318" width="12.873999999999999" height="30" rx="3" fill="#087F73" stroke="none" stroke-width="1.4"/>
+<text x="212.874" y="340" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#172B4D">0.157 s</text>
+<text x="32" y="412" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#087F73">46.57× faster identical retry; application submitted 0 duplicate payload bytes.</text>
+</svg>

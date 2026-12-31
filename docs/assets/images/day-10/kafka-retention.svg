@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="430" viewBox="0 0 1180 430" role="img" aria-labelledby="title desc"><title id="title">Kafka offsets are logical positions, not disk addresses</title><desc id="desc">Illustrative retention deletes earlier segments and moves earliest offset to end. Actual partition 3 of market.raw.trades had earliest and latest 18498.</desc><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#51647B"/></marker></defs>
+<rect x="0" y="0" width="1180" height="430" rx="0" fill="#fff" stroke="none" stroke-width="1.4"/>
+<text x="32" y="44" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#172B4D">Kafka offsets are logical positions, not disk addresses</text>
+<text x="32" y="75" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">One partition, before and after retention; future append continues at the log end</text>
+<text x="32" y="125" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#172B4D">Illustrative before expiration</text>
+<rect x="315" y="143" width="168" height="59" rx="5" fill="#176EAA" stroke="none" stroke-width="1.4"/>
+<text x="399" y="180" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#fff">18,495</text>
+<rect x="500" y="143" width="168" height="59" rx="5" fill="#176EAA" stroke="none" stroke-width="1.4"/>
+<text x="584" y="180" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#fff">18,496</text>
+<rect x="685" y="143" width="168" height="59" rx="5" fill="#176EAA" stroke="none" stroke-width="1.4"/>
+<text x="769" y="180" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#fff">18,497</text>
+<rect x="870" y="143" width="168" height="59" rx="5" fill="#F2F5F8" stroke="none" stroke-width="1.4"/>
+<text x="954" y="180" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#51647B">18,498</text>
+<text x="1090" y="226" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">end (next)</text>
+<text x="32" y="277" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#172B4D">Observed empty span</text>
+<rect x="870" y="291" width="168" height="59" rx="10" fill="#E5F5EF" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="954" y="328" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#087F73">18,498</text>
+<text x="843" y="328" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">earliest = end →</text>
+<text x="32" y="387" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#087F73">Expired segments release storage. Monotonic offset numbers do not reserve old disk slots.</text>
+</svg>

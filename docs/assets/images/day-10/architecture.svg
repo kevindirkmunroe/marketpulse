@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="500" viewBox="0 0 1180 500" role="img" aria-labelledby="title desc"><title id="title">MarketPulse | Two persistence paths</title><desc id="desc">Historical JSONL to local Parquet and S3 is verified. Kafka to Flink to ClickHouse and Grafana is the earlier path. Continuous archival is deferred.</desc><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#51647B"/></marker></defs>
+<rect x="0" y="0" width="1180" height="500" rx="0" fill="#fff" stroke="none" stroke-width="1.4"/>
+<text x="32" y="44" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#172B4D">MarketPulse | Two persistence paths</text>
+<text x="32" y="75" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">Day 10 adds independent historical storage without changing the analytical pipeline</text>
+<rect x="32" y="112" width="180" height="102" rx="10" fill="#E8F3FA" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="122.0" y="140" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Coinbase</text>
+<text x="122.0" y="166" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Exchange</text>
+<text x="122.0" y="189" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Advanced</text>
+<rect x="253" y="112" width="220" height="102" rx="10" fill="#E8F3FA" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="363.0" y="140" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Python ingestion</text>
+<text x="363.0" y="166" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Raw capture</text>
+<text x="363.0" y="189" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Day 09 validation</text>
+<rect x="520" y="112" width="190" height="102" rx="10" fill="#E8F3FA" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="615.0" y="140" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Kafka</text>
+<text x="615.0" y="166" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Normal topics</text>
+<rect x="755" y="112" width="170" height="102" rx="10" fill="#E8F3FA" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="840.0" y="140" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Flink</text>
+<text x="840.0" y="166" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Aggregations</text>
+<rect x="970" y="112" width="178" height="102" rx="10" fill="#E8F3FA" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="1059.0" y="140" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">ClickHouse</text>
+<text x="1059.0" y="166" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">→ Grafana</text>
+<line x1="212" y1="163" x2="251" y2="163" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="473" y1="163" x2="518" y2="163" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="710" y1="163" x2="753" y2="163" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="925" y1="163" x2="968" y2="163" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="253" y="300" width="220" height="108" rx="10" fill="#F2F5F8" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="363.0" y="328" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Historical JSONL</text>
+<text x="363.0" y="354" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">As-observed records</text>
+<rect x="520" y="300" width="220" height="108" rx="10" fill="#E5F5EF" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="630.0" y="328" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Bronze Parquet</text>
+<text x="630.0" y="354" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Bounded row groups</text>
+<text x="630.0" y="377" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Verified local files</text>
+<rect x="940" y="300" width="208" height="108" rx="10" fill="#E5F5EF" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="1044.0" y="328" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">AWS S3</text>
+<text x="1044.0" y="354" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Private bronze/</text>
+<text x="1044.0" y="377" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Verified readback</text>
+<line x1="363" y1="214" x2="363" y2="298" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="473" y1="354" x2="518" y2="354" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="740" y1="354" x2="938" y2="354" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M615 214 V298" fill="none" stroke="#51647B" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)" stroke-dasharray="6 5"/>
+<text x="632" y="262" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#51647B">Future archival consumer</text>
+<text x="32" y="455" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#087F73">Solid = existing or verified path. Dashed = proposed continuous archival, not deployed.</text>
+</svg>

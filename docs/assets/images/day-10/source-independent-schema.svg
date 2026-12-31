@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="475" viewBox="0 0 1180 475" role="img" aria-labelledby="title desc"><title id="title">One Bronze schema, two different source shapes</title><desc id="desc">Exchange uses type and Advanced uses channel with nested events. Both become a common ten-column Bronze record, holding original decoded payload JSON.</desc><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#51647B"/></marker></defs>
+<rect x="0" y="0" width="1180" height="475" rx="0" fill="#fff" stroke="none" stroke-width="1.4"/>
+<text x="32" y="44" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#172B4D">One Bronze schema, two different source shapes</text>
+<text x="32" y="75" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">Decouple storage shape from source-specific message shape</text>
+<rect x="32" y="113" width="350" height="139" rx="10" fill="#E8F3FA" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="207.0" y="141" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Exchange</text>
+<text x="207.0" y="167" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">type: last_match</text>
+<text x="207.0" y="190" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">product_id, price, size, trade_id</text>
+<text x="207.0" y="213" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">No channel field</text>
+<rect x="32" y="293" width="350" height="139" rx="10" fill="#E8F3FA" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="207.0" y="321" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Advanced</text>
+<text x="207.0" y="347" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">channel: l2_data</text>
+<text x="207.0" y="370" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">events[] → updates[]</text>
+<text x="207.0" y="393" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Snapshot example: 3,116 levels</text>
+<rect x="460" y="172" width="286" height="190" rx="10" fill="#E5F5EF" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="603.0" y="200" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Bronze adapter</text>
+<text x="603.0" y="226" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Normalize ingested_at to UTC</text>
+<text x="603.0" y="249" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Preserve payload as JSON</text>
+<text x="603.0" y="272" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Keep distinct provenance</text>
+<text x="603.0" y="295" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">No trade/order-book flattening</text>
+<path d="M382 182 H420 V255 H458" fill="none" stroke="#51647B" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M382 362 H420 V277 H458" fill="none" stroke="#51647B" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="825" y="172" width="323" height="190" rx="10" fill="#E5F5EF" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="986.5" y="200" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">10-column Parquet schema</text>
+<text x="986.5" y="226" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Source, time, payload_json</text>
+<text x="986.5" y="249" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Nullable contract version</text>
+<text x="986.5" y="272" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Kafka topic / partition / offset / key</text>
+<text x="986.5" y="295" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Capture file / line</text>
+<line x1="746" y1="267" x2="823" y2="267" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+</svg>

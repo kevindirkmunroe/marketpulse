@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="505" viewBox="0 0 1180 505" role="img" aria-labelledby="title desc"><title id="title">Proposed bounded archival | why it was deferred</title><desc id="desc">A fixed offset range can be archived then committed, but a replay with a different batch boundary can create overlapping keys. No consumer archival implemented.</desc><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#51647B"/></marker></defs>
+<rect x="0" y="0" width="1180" height="505" rx="0" fill="#fff" stroke="none" stroke-width="1.4"/>
+<text x="32" y="44" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#172B4D">Proposed bounded archival | why it was deferred</text>
+<text x="32" y="75" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">Illustrative ranges (not actual consumed messages); start inclusive, end exclusive</text>
+<rect x="32" y="105" width="270" height="102" rx="10" fill="#E8F3FA" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="167.0" y="133" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Capture finite range</text>
+<text x="167.0" y="159" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Read explicit partition range</text>
+<rect x="359" y="105" width="270" height="102" rx="10" fill="#E8F3FA" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="494.0" y="133" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Write + verify S3</text>
+<text x="494.0" y="159" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Object identity includes range</text>
+<rect x="686" y="105" width="462" height="102" rx="10" fill="#E8F3FA" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="917.0" y="133" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Commit next offset</text>
+<text x="917.0" y="159" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Only after verified durable publication</text>
+<line x1="302" y1="156" x2="357" y2="156" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="629" y1="156" x2="684" y2="156" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="32" y="257" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#172B4D">Attempt A</text>
+<rect x="245" y="240" width="500" height="40" rx="4" fill="#176EAA" stroke="none" stroke-width="1.4"/>
+<text x="260" y="266" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#fff">[18,498, 18,998) → object A</text>
+<text x="32" y="328" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#172B4D">Restart B</text>
+<rect x="245" y="311" width="700" height="40" rx="4" fill="#087F73" stroke="none" stroke-width="1.4"/>
+<text x="260" y="337" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#fff">[18,498, 19,198) → object B</text>
+<line x1="745" y1="281" x2="745" y2="310" stroke="#51647B" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="245" y="388" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#172B4D">500 previously archived offsets overlap, but the object keys differ.</text>
+<text x="32" y="453" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">A fixed-range demonstration helps explain commit order; durable range recovery is the real requirement.</text>
+</svg>

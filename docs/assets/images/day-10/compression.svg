@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="480" viewBox="0 0 1180 480" role="img" aria-labelledby="title desc"><title id="title">Historical archive | same messages, fewer bytes</title><desc id="desc">Exchange input 20,840,900 and output 4,720,772 bytes. Advanced input 116,305,691 and output 18,650,251 bytes.</desc><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#51647B"/></marker></defs>
+<rect x="0" y="0" width="1180" height="480" rx="0" fill="#fff" stroke="none" stroke-width="1.4"/>
+<text x="32" y="44" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#172B4D">Historical archive | same messages, fewer bytes</text>
+<text x="32" y="75" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">Snappy Parquet plus compact representation; size reduction is an end-to-end observation</text>
+<text x="32" y="145" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#172B4D">Exchange</text>
+<text x="240" y="141" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">JSONL</text>
+<text x="240" y="182" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Parquet</text>
+<rect x="335" y="125" width="115.49332083333333" height="28" rx="4" fill="#176EAA" stroke="none" stroke-width="1.4"/>
+<text x="459.4933208333333" y="145" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#172B4D">19.88 MiB</text>
+<rect x="335" y="166" width="26.160944833333332" height="28" rx="4" fill="#087F73" stroke="none" stroke-width="1.4"/>
+<text x="370.16094483333336" y="186" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#172B4D">4.50 MiB</text>
+<text x="335" y="220" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#087F73">77.35% reduction</text>
+<text x="32" y="287" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#172B4D">Advanced</text>
+<text x="240" y="283" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">JSONL</text>
+<text x="240" y="324" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Parquet</text>
+<rect x="335" y="267" width="644.5273709583333" height="28" rx="4" fill="#176EAA" stroke="none" stroke-width="1.4"/>
+<text x="988.5273709583333" y="287" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#172B4D">110.92 MiB</text>
+<rect x="335" y="308" width="103.35347429166666" height="28" rx="4" fill="#087F73" stroke="none" stroke-width="1.4"/>
+<text x="447.35347429166666" y="328" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#172B4D">17.79 MiB</text>
+<text x="335" y="362" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#087F73">83.96% reduction</text>
+<text x="32" y="430" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#087F73">Combined: 130.79 MiB → 22.29 MiB   |   160,517 rows   |   82.96% smaller</text>
+</svg>

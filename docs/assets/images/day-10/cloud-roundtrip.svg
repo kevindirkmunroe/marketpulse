@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="411" viewBox="0 0 1180 411" role="img" aria-labelledby="title desc"><title id="title">Cloud round-trip | verify both bytes and contents</title><desc id="desc">Original JSONL is reconciled with local Parquet; SHA256 and S3 metadata verify upload, then downloaded Parquet is hashed and reconciled independently.</desc><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#51647B"/></marker></defs>
+<rect x="0" y="0" width="1180" height="411" rx="0" fill="#fff" stroke="none" stroke-width="1.4"/>
+<text x="32" y="44" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#172B4D">Cloud round-trip | verify both bytes and contents</text>
+<text x="32" y="75" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">Successful HTTP delivery alone is not evidence of recoverability</text>
+<rect x="32" y="118" width="238" height="122" rx="10" fill="#E8F3FA" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="151.0" y="146" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Original JSONL</text>
+<text x="151.0" y="172" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">160,517 rows</text>
+<text x="151.0" y="195" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Independent comparison</text>
+<rect x="323" y="118" width="238" height="122" rx="10" fill="#E5F5EF" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="442.0" y="146" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Local Parquet</text>
+<text x="442.0" y="172" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">23,371,023 bytes</text>
+<text x="442.0" y="195" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">SHA-256 manifest</text>
+<rect x="614" y="118" width="238" height="122" rx="10" fill="#E5F5EF" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="733.0" y="146" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Private S3 bucket</text>
+<text x="733.0" y="172" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Size + checksum + SSE</text>
+<text x="733.0" y="195" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Two archive objects</text>
+<rect x="905" y="118" width="243" height="122" rx="10" fill="#E5F5EF" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="1026.5" y="146" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Downloaded Parquet</text>
+<text x="1026.5" y="172" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Same SHA-256 values</text>
+<text x="1026.5" y="195" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Same schema and order</text>
+<line x1="270" y1="179" x2="321" y2="179" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="561" y1="179" x2="612" y2="179" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="852" y1="179" x2="903" y2="179" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M1026 240 V292 H151 V242" fill="none" stroke="#51647B" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="589" y="322" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#087F73">Independent readback reconciliation against original JSONL</text>
+<text x="32" y="380" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#087F73">Both full comparisons: 1,605,170 field checks each, zero mismatches.</text>
+</svg>

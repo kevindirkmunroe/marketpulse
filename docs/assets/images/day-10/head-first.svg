@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="580" viewBox="0 0 1180 580" role="img" aria-labelledby="title desc"><title id="title">HEAD-first S3 upload | safe no-overwrite path</title><desc id="desc">Preflight HEAD compares existing checksum size and encryption, or 404 allows a conditional PUT. A 412 triggers verification of race winner; other errors propagate.</desc><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#51647B"/></marker></defs>
+<rect x="0" y="0" width="1180" height="580" rx="0" fill="#fff" stroke="none" stroke-width="1.4"/>
+<text x="32" y="44" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#172B4D">HEAD-first S3 upload | safe no-overwrite path</text>
+<text x="32" y="75" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">Optimization preserves the conditional-write guard against concurrent creation</text>
+<rect x="32" y="120" width="220" height="105" rx="10" fill="#E8F3FA" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="142.0" y="148" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Local file</text>
+<text x="142.0" y="174" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Size + SHA-256</text>
+<rect x="325" y="120" width="230" height="105" rx="10" fill="#E8F3FA" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="440.0" y="148" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">HEAD object</text>
+<text x="440.0" y="174" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">ChecksumMode enabled</text>
+<line x1="252" y1="172" x2="323" y2="172" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="690" y="102" width="458" height="108" rx="10" fill="#E5F5EF" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="919.0" y="130" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Object exists</text>
+<text x="919.0" y="156" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Compare size, SHA-256 and SSE</text>
+<text x="919.0" y="179" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Match → success; mismatch → reject</text>
+<path d="M555 155 H688" fill="none" stroke="#51647B" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="606" y="139" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#087F73">200</text>
+<rect x="325" y="300" width="230" height="125" rx="10" fill="#E8F3FA" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="440.0" y="328" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Conditional PUT</text>
+<text x="440.0" y="354" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Only on HEAD 404</text>
+<text x="440.0" y="377" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">If-None-Match: *</text>
+<text x="440.0" y="400" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">ChecksumSHA256</text>
+<line x1="440" y1="225" x2="440" y2="298" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="453" y="269" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#172B4D">404</text>
+<rect x="690" y="300" width="458" height="125" rx="10" fill="#E5F5EF" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="919.0" y="328" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Verify stored object</text>
+<text x="919.0" y="354" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">New object or 412 race winner</text>
+<text x="919.0" y="377" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">HEAD again; compare identity</text>
+<text x="919.0" y="400" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Return success only when verified</text>
+<line x1="555" y1="362" x2="688" y2="362" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="32" y="300" width="218" height="125" rx="10" fill="#FFF3D9" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="141.0" y="328" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Other failures</text>
+<text x="141.0" y="354" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">403 / 409 / 5xx etc.</text>
+<text x="141.0" y="377" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Propagate failure</text>
+<text x="141.0" y="400" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Never assume absent</text>
+<path d="M375 225 V260 H140 V298" fill="none" stroke="#51647B" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<line x1="325" y1="396" x2="252" y2="396" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="32" y="486" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#087F73">Identical retry: 1 HEAD, 0 PUT.   New object: 2 HEADs, 1 PUT.</text>
+<text x="32" y="520" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#51647B">A HEAD result alone is insufficient to authorize an unconditional write.</text>
+</svg>

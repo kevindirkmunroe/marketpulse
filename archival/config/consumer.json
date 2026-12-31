@@ -1,0 +1,13 @@
+{
+    "bootstrap.servers": "127.0.0.1:9092",
+    "group.id": "marketpulse-bronze-archival",
+    "client.id": "marketpulse-archival",
+    "enable.auto.commit": false,
+    "enable.auto.offset.store": false,
+    "auto.offset.reset": "error",
+    "max.poll.interval.ms": 300000,
+    "session.timeout.ms": 45000,
+    "fetch.message.max.bytes": 18874368,
+    "fetch.max.bytes": 33554432,
+    "allow.auto.create.topics": false
+}

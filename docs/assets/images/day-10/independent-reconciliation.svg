@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="438" viewBox="0 0 1180 438" role="img" aria-labelledby="title desc"><title id="title">Independent reconciliation | avoid shared bugs</title><desc id="desc">Input source and archive are independently read and compared; using the historical mapper also to generate expected values risks matching its bugs.</desc><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#51647B"/></marker></defs>
+<rect x="0" y="0" width="1180" height="438" rx="0" fill="#fff" stroke="none" stroke-width="1.4"/>
+<text x="32" y="44" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#172B4D">Independent reconciliation | avoid shared bugs</text>
+<text x="32" y="75" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">Check the evidence rather than testing a function against itself</text>
+<rect x="32" y="119" width="225" height="115" rx="10" fill="#E8F3FA" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="144.5" y="147" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Original JSONL</text>
+<text x="144.5" y="173" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Read original lines</text>
+<text x="144.5" y="196" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Expected field values</text>
+<rect x="350" y="105" width="250" height="105" rx="10" fill="#F2F5F8" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="475.0" y="133" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Historical mapper</text>
+<text x="475.0" y="159" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Writes Bronze archive</text>
+<rect x="350" y="274" width="250" height="105" rx="10" fill="#E5F5EF" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="475.0" y="302" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Independent reader</text>
+<text x="475.0" y="328" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Read actual Parquet fields</text>
+<rect x="760" y="183" width="388" height="131" rx="10" fill="#E5F5EF" stroke="#B5C5D2" stroke-width="1.4"/>
+<text x="954.0" y="211" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172B4D">Field-by-field comparison</text>
+<text x="954.0" y="237" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Ten fields per row + schema/order</text>
+<text x="954.0" y="260" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">160,517 rows; 1,605,170 checks</text>
+<text x="954.0" y="283" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#51647B">Zero mismatches in each pass</text>
+<line x1="257" y1="150" x2="348" y2="150" stroke="#51647B" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M475 210 V272" fill="none" stroke="#51647B" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M257 207 H300 V235 H758" fill="none" stroke="#51647B" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M600 326 H690 V282 H758" fill="none" stroke="#51647B" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="32" y="414" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#51647B">A shared off-by-one error in capture_line could otherwise pass both paths.</text>
+</svg>

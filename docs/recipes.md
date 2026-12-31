@@ -21,3 +21,4 @@ developed during the MarketPulse project.
 - [Day 07 — Market Activity Analytics]({{ '/recipes/day-07-market-activity-analytics/' | relative_url }})
 - [Day 08 — Market Activity Visualization]({{ '/recipes/day-08-market-activity-visualization/' | relative_url }})
 - [Day 09 — Data Contracts and Validation]({{ '/recipes/day-09-data-contracts-and-validation/' | relative_url }})
+- [Day 10 — AWS S3, Parquet and Historical Archival]({{ '/recipes/day-10-s3-parquet-historical-data-lake/' | relative_url }})

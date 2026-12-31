@@ -10,3 +10,4 @@ title: Architecture
 - [ADR-007 — Composable Financial Aggregation and Decimal Precision]({{ '/decisions/007-composable-financial-aggregation/' | relative_url }})
 - [ADR-008 — Independent Analytical Serving]({{ '/decisions/008-independent-analytical-serving/' | relative_url }})
 - [ADR-009 — Ingestion Boundary Contract Enforcement]({{ '/decisions/009-ingestion-boundary-contract-enforcement/' | relative_url }})
+- [ADR-010 — Independent Bronze Archival]({{ '/decisions/010-independent-bronze-archival/' | relative_url }})
